@@ -1,5 +1,273 @@
 [
   {
+    "id": "wanted-400633",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400633",
+    "title": "HR Manager",
+    "company": "바잉스퀘어",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "mid",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400631",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400631",
+    "title": "[CHAI CRE.W] HR기획 담당자(5년 ~ 10년)",
+    "company": "차이커뮤니케이션",
+    "location": "서울",
+    "deadline": "2026-12-13",
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400597",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400597",
+    "title": "[베리시] 노무사",
+    "company": "딥다이브",
+    "location": "서울",
+    "deadline": "2026-12-31",
+    "role": [
+      "ER"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400593",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400593",
+    "title": "[베리시] 시니어 리크루터",
+    "company": "딥다이브",
+    "location": "서울",
+    "deadline": "2026-12-31",
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "mid",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400592",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400592",
+    "title": "인사/총무 담당자",
+    "company": "모비콘텐츠테크",
+    "location": "서울",
+    "deadline": "2026-12-27",
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400591",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400591",
+    "title": "[베리시] 시니어 HRBP",
+    "company": "딥다이브",
+    "location": "서울",
+    "deadline": "2026-12-31",
+    "role": [
+      "BP"
+    ],
+    "hr_confidence": "high",
+    "grade": "mid",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400590",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400590",
+    "title": "[베리시] 인사 전략 리드",
+    "company": "딥다이브",
+    "location": "서울",
+    "deadline": "2026-12-31",
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400589",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400589",
+    "title": "[베리시] 조직문화·HRD 매니저",
+    "company": "딥다이브",
+    "location": "서울",
+    "deadline": "2026-12-31",
+    "role": [
+      "HRD",
+      "OD"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400588",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400588",
+    "title": "채용운영 코디네이터 (계약직)",
+    "company": "딥다이브",
+    "location": "서울",
+    "deadline": "2026-12-31",
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400575",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400575",
+    "title": "Payroll Specialist (급여 전문가)",
+    "company": "휴먼컨설팅그룹",
+    "location": "경기",
+    "deadline": null,
+    "role": [
+      "PAY"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400491",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400491",
+    "title": "[토스]  Culture Coordinator",
+    "company": "비바리퍼블리카(토스)",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "OD"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-400432",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/400432",
+    "title": "채용팀 리드",
+    "company": "아렌시아",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-358981",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/358981",
+    "title": "People Operations Manager (HRM)",
+    "company": "아임웹",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "mid",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-339849",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/339849",
+    "title": "Recruiting Business Partner",
+    "company": "레브잇",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "TA",
+      "BP"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-11-30T01:34:36+09:00",
+    "company_type": "smb"
+  },
+  {
     "id": "kvca-3435",
     "source": "kvca",
     "source_label": "한국벤처캐피탈협회",
@@ -947,25 +1215,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-398310",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/398310",
-    "title": "[한화모멘텀] HR(인력운영)",
-    "company": "한화그룹 (Hanwha)",
-    "location": "경남",
-    "deadline": "2026-11-29",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-398272",
     "source": "wanted",
     "source_label": "원티드",
@@ -1304,25 +1553,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-397574",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/397574",
-    "title": "Talent Acquisition Partner",
-    "company": "인포시즈",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-397517",
     "source": "wanted",
     "source_label": "원티드",
@@ -1416,25 +1646,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-397247",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/397247",
-    "title": "채용 담당자",
-    "company": "메디쿼터스",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-397089",
     "source": "wanted",
     "source_label": "원티드",
@@ -1448,121 +1659,6 @@
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-397074",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/397074",
-    "title": "[베리시] 조직문화·HRD 매니저",
-    "company": "딥다이브",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "HRD",
-      "OD"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-397073",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/397073",
-    "title": "[베리시] 노무사",
-    "company": "딥다이브",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "ER"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-397072",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/397072",
-    "title": "[베리시] 인사 전략 리드",
-    "company": "딥다이브",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-397070",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/397070",
-    "title": "[베리시] 주니어 리크루터",
-    "company": "딥다이브",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-397068",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/397068",
-    "title": "[베리시] 주니어 HRBP",
-    "company": "딥다이브",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "BP"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-397067",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/397067",
-    "title": "[베리시] 시니어 HRBP",
-    "company": "딥다이브",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "BP"
-    ],
-    "hr_confidence": "high",
-    "grade": "mid",
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
@@ -1658,25 +1754,6 @@
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-396628",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/396628",
-    "title": "경영관리팀 HR 시니어 담당자 (인사운영 / 인사기획 )",
-    "company": "매니코어소프트",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "mid",
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
@@ -1798,25 +1875,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-396246",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/396246",
-    "title": "[베리시] 시니어 리크루터",
-    "company": "딥다이브",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-396219",
     "source": "wanted",
     "source_label": "원티드",
@@ -1847,25 +1905,6 @@
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-396190",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/396190",
-    "title": "HR Manager (신입)",
-    "company": "여기어때컴퍼니",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "mid",
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
@@ -2159,23 +2198,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-366720",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/366720",
-    "title": "Insurance Solution Coach (보험 솔루션 팀 코치)",
-    "company": "뱅크샐러드",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "review",
-    "grade": "member",
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-335498",
     "source": "wanted",
     "source_label": "원티드",
@@ -2328,44 +2350,6 @@
     "company_type": "enterprise"
   },
   {
-    "id": "wanted-395212",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/395212",
-    "title": "경영지원팀 인사/총무 담당",
-    "company": "블랙페이퍼",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-29T12:07:02+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-395126",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/395126",
-    "title": "[공통] HRM - HR 전략/제도 기획",
-    "company": "현대오토에버",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-29T12:07:02+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-395122",
     "source": "wanted",
     "source_label": "원티드",
@@ -2436,25 +2420,6 @@
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-29T12:07:02+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-394443",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/394443",
-    "title": "채용운영 코디네이터 (계약직)",
-    "company": "딥다이브",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-29T12:07:02+09:00",
@@ -2742,25 +2707,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-392670",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/392670",
-    "title": "인사·총무 운영 매니저 (컨설턴트팀)",
-    "company": "렌트리",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-392461",
     "source": "wanted",
     "source_label": "원티드",
@@ -2883,26 +2829,6 @@
     "deadline": null,
     "role": [
       "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-392072",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/392072",
-    "title": "급여·인사총무 담당자 (HR Generalist)",
-    "company": "이우소프트",
-    "location": "경기",
-    "deadline": null,
-    "role": [
-      "HRM",
-      "PAY"
     ],
     "hr_confidence": "high",
     "grade": "member",
@@ -3176,23 +3102,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-389550",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/389550",
-    "title": "General Affairs Manager",
-    "company": "아임웹",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "review",
-    "grade": "mid",
-    "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-389474",
     "source": "wanted",
     "source_label": "원티드",
@@ -3394,25 +3303,6 @@
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-386983",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/386983",
-    "title": "Compensation Manager (Operations)",
-    "company": "토스뱅크",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "CB"
-    ],
-    "hr_confidence": "high",
-    "grade": "mid",
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
@@ -4177,25 +4067,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-380252",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/380252",
-    "title": "인사 담당자",
-    "company": "쿼터풀",
-    "location": "경기",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-380194",
     "source": "wanted",
     "source_label": "원티드",
@@ -4574,25 +4445,6 @@
     "hr_confidence": "high",
     "grade": "member",
     "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-372554",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/372554",
-    "title": "HR Manager (3년 이상)",
-    "company": "데일리샷",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "mid",
-    "exp_min": 3,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
     "company_type": "smb"
