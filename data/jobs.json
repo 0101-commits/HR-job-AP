@@ -1,18 +1,74 @@
 [
   {
-    "id": "kvca-3436",
+    "id": "kvca-3440",
     "source": "kvca",
     "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3436",
-    "title": "한전기술지주 주식회사 경력직원 모집 공고_준법감시팀장",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3440",
+    "title": "\"\"접수기한 연장\"\" 키움인베스트먼트(주) 법무팀(컴플라이언스) 업무(육아휴직 대체인력) 채용",
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "HRM"
+      "TA"
     ],
-    "hr_confidence": "review",
-    "grade": "lead",
-    "first_seen": "2026-11-30T13:46:36+09:00",
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-01T05:35:11+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "kvca-3439",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3439",
+    "title": "크릿벤처스 관리팀 채용연계형 인턴 채용공고",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-01T05:35:11+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "kvca-3438",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3438",
+    "title": "원익투자파트너스(주) 기획관리본부(경력직) 채용 공고",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-01T05:35:11+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "kvca-3437",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3437",
+    "title": "TWGF파트너스 (신기술금융사) 투자심사역 채용 공고",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-01T05:35:11+09:00",
     "company_type": "smb"
   },
   {
@@ -834,26 +890,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-399280",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/399280",
-    "title": "HR담당자 (조직문화/인재채용)",
-    "company": "렛유인에듀",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "TA",
-      "OD"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-399266",
     "source": "wanted",
     "source_label": "원티드",
@@ -945,42 +981,6 @@
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-21T01:27:32+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3429",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3429",
-    "title": "[포항공과대학교기술지주(포스텍홀딩스)] 투자심사역(시니어/주니어) 채용",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-20T13:35:53+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3428",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3428",
-    "title": "[한국성장금융투자운용] 2026년도 제4차 경력직원 채용(준법/법무 부문)",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T13:44:14+09:00",
     "company_type": "smb"
   },
   {
@@ -1188,44 +1188,6 @@
     "hr_confidence": "high",
     "grade": "mid",
     "exp_min": 7,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-398315",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/398315",
-    "title": "[한화시스템/방산] Recruiter",
-    "company": "한화그룹 (Hanwha)",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-398313",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/398313",
-    "title": "[한화시스템/방산] Global HR Manager",
-    "company": "한화그룹 (Hanwha)",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
     "company_type": "smb"
@@ -1984,25 +1946,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-395740",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/395740",
-    "title": "[dusk그룹] HR담당자",
-    "company": "더스크랙",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-395713",
     "source": "wanted",
     "source_label": "원티드",
@@ -2016,25 +1959,6 @@
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-395626",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/395626",
-    "title": "HR 담당자",
-    "company": "밀도",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
@@ -2115,25 +2039,6 @@
     "grade": "member",
     "exp_min": 1,
     "exp_max": 3,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-391006",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/391006",
-    "title": "피플컬처팀 리드 (HR Lead)",
-    "company": "워트인텔리전스",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "OD"
-    ],
-    "hr_confidence": "high",
-    "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
     "company_type": "smb"
   },
@@ -2307,24 +2212,6 @@
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3427",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3427",
-    "title": "키움인베스트먼트(주) 법무팀(컴플라이언스) 업무(육아휴직 대체인력) 채용",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-13T20:39:46+09:00",
     "company_type": "smb"
   },
   {
@@ -2699,25 +2586,6 @@
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-392461",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/392461",
-    "title": "인사/총무 팀장",
-    "company": "누리하우스",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "lead",
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
@@ -4766,25 +4634,6 @@
     "grade": "member",
     "exp_min": 3,
     "exp_max": 7,
-    "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-341318",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/341318",
-    "title": "HR 매니저 (5년 이상)",
-    "company": "테이텀",
-    "location": "서울",
-    "deadline": "2026-11-30",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": 5,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
     "company_type": "smb"
   },
