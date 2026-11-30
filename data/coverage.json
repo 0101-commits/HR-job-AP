@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T01:35:05+09:00",
+  "updated_at": "2026-11-30T13:46:42+09:00",
   "sources": [
     {
       "id": "jobflex",
@@ -71,7 +71,7 @@
       "id": "jibe",
       "label": "Aon (Jibe JSON)",
       "status": "ok",
-      "last_ok": "2026-11-30T01:34:04+09:00",
+      "last_ok": "2026-11-30T13:46:13+09:00",
       "current_count": 0,
       "count_history": [
         0,
@@ -147,8 +147,8 @@
     {
       "id": "kakao",
       "label": "Kakao Careers",
-      "status": "fail",
-      "last_ok": "2026-11-29T13:12:15+09:00",
+      "status": "ok",
+      "last_ok": "2026-11-30T13:46:14+09:00",
       "current_count": 3,
       "count_history": [
         3,
@@ -164,7 +164,7 @@
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
-      "note": "수집 실패 — 직전값 유지: <urlopen error timed out>"
+      "note": "갱신 성공"
     },
     {
       "id": "saramin",
@@ -180,9 +180,9 @@
     {
       "id": "wanted",
       "label": "원티드 안전망",
-      "status": "ok",
+      "status": "fail",
       "last_ok": "2026-11-30T01:34:36+09:00",
-      "current_count": 248,
+      "current_count": 244,
       "count_history": [
         270,
         266,
@@ -197,7 +197,7 @@
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
-      "note": "갱신 성공"
+      "note": "수집 실패 — 직전값 유지: HTTP Error 403: Forbidden"
     },
     {
       "id": "kofia",
@@ -225,7 +225,7 @@
       "id": "kvca",
       "label": "한국벤처캐피탈협회",
       "status": "ok",
-      "last_ok": "2026-11-30T01:34:58+09:00",
+      "last_ok": "2026-11-30T13:46:36+09:00",
       "current_count": 10,
       "count_history": [
         10,
@@ -247,7 +247,7 @@
       "id": "ksa",
       "label": "한국표준협회 채용정보",
       "status": "ok",
-      "last_ok": "2026-11-30T01:35:02+09:00",
+      "last_ok": "2026-11-30T13:46:40+09:00",
       "current_count": 10,
       "count_history": [
         10,
@@ -269,7 +269,7 @@
       "id": "khidi",
       "label": "한국보건산업진흥원 채용공고",
       "status": "ok",
-      "last_ok": "2026-11-30T01:35:05+09:00",
+      "last_ok": "2026-11-30T13:46:42+09:00",
       "current_count": 10,
       "count_history": [
         10,

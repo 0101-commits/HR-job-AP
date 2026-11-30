@@ -1,5 +1,21 @@
 [
   {
+    "id": "kvca-3436",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3436",
+    "title": "한전기술지주 주식회사 경력직원 모집 공고_준법감시팀장",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "review",
+    "grade": "lead",
+    "first_seen": "2026-11-30T13:46:36+09:00",
+    "company_type": "smb"
+  },
+  {
     "id": "wanted-400633",
     "source": "wanted",
     "source_label": "원티드",
@@ -2309,24 +2325,6 @@
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-13T20:39:46+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3426",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3426",
-    "title": "비엔에이치인베스트먼트(유) 투자심사역 채용",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-13T01:23:41+09:00",
     "company_type": "smb"
   },
   {
