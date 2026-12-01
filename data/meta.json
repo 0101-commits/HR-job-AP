@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T05:35:17+09:00",
+  "updated_at": "2026-12-01T21:35:40+09:00",
   "schedule_kst": [
     "09:00",
     "13:00",
@@ -7,5 +7,5 @@
   ],
   "version": "2.1",
   "total_jobs": 259,
-  "review_jobs": 22
+  "review_jobs": 23
 }
