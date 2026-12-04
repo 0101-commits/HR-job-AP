@@ -1,5 +1,23 @@
 [
   {
+    "id": "kvca-3446",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3446",
+    "title": "쿼드벤처스(주) 경력직 투자심사역 채용공고",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-04T20:49:29+09:00",
+    "company_type": "smb"
+  },
+  {
     "id": "kvca-3445",
     "source": "kvca",
     "source_label": "한국벤처캐피탈협회",
@@ -87,22 +105,6 @@
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-03T03:47:52+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3436",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3436",
-    "title": "한전기술지주 주식회사 경력직원 모집 공고_준법감시팀장",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "review",
-    "grade": "lead",
-    "first_seen": "2026-12-01T21:35:34+09:00",
     "company_type": "smb"
   },
   {
