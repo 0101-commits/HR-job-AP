@@ -927,25 +927,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-399257",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/399257",
-    "title": "[한화솔루션 전략/운영부문] 인사운영",
-    "company": "한화그룹 (Hanwha)",
-    "location": "서울",
-    "deadline": "2026-12-06",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-399137",
     "source": "wanted",
     "source_label": "원티드",
