@@ -1,18 +1,38 @@
 [
   {
-    "id": "kvca-3436",
+    "id": "kvca-3448",
     "source": "kvca",
     "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3436",
-    "title": "한전기술지주 주식회사 경력직원 모집 공고_준법감시팀장",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3448",
+    "title": "에스브이인베스트먼트(주) 경영기획부문 리스크관리팀(펀드관리) 경력 채용",
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "HRM"
+      "TA"
     ],
-    "hr_confidence": "review",
-    "grade": "lead",
-    "first_seen": "2026-12-07T13:52:22+09:00",
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-09T17:12:19+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "kvca-3447",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3447",
+    "title": "에스브이인베스트먼트(주) 경영기획부문 투자관리팀 인턴 채용",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-09T17:12:19+09:00",
     "company_type": "smb"
   },
   {
@@ -147,24 +167,6 @@
     "source_label": "한국벤처캐피탈협회",
     "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3439",
     "title": "크릿벤처스 관리팀 채용연계형 인턴 채용공고",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-01T05:35:11+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3437",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3437",
-    "title": "TWGF파트너스 (신기술금융사) 투자심사역 채용 공고",
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
@@ -2378,25 +2380,6 @@
     "hr_confidence": "high",
     "grade": "member",
     "exp_min": 2,
-    "exp_max": null,
-    "first_seen": "2026-10-23T11:13:08+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-393540",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/393540",
-    "title": "인사총무 매니저",
-    "company": "비마이마케터",
-    "location": "서울",
-    "deadline": "2026-12-08",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-23T11:13:08+09:00",
     "company_type": "smb"
