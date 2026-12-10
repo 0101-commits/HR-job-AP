@@ -1,5 +1,23 @@
 [
   {
+    "id": "kvca-3450",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3450",
+    "title": "한국벤처캐피탈협회 2026년도 제8차 직원 채용",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-10T20:46:52+09:00",
+    "company_type": "smb"
+  },
+  {
     "id": "kvca-3448",
     "source": "kvca",
     "source_label": "한국벤처캐피탈협회",
@@ -149,24 +167,6 @@
     "source_label": "한국벤처캐피탈협회",
     "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3440",
     "title": "\"\"접수기한 연장\"\" 키움인베스트먼트(주) 법무팀(컴플라이언스) 업무(육아휴직 대체인력) 채용",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-01T05:35:11+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3439",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3439",
-    "title": "크릿벤처스 관리팀 채용연계형 인턴 채용공고",
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
