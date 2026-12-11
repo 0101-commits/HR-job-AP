@@ -1,5 +1,41 @@
 [
   {
+    "id": "kvca-3453",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3453",
+    "title": "경영기획본부 리셉션·총무 매니저 채용",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-11T21:30:40+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "kvca-3451",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3451",
+    "title": "이에스인베스터(주) 투자본부(인턴) 채용공고",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-11T21:30:40+09:00",
+    "company_type": "smb"
+  },
+  {
     "id": "kvca-3450",
     "source": "kvca",
     "source_label": "한국벤처캐피탈협회",
@@ -141,42 +177,6 @@
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-03T03:47:52+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3441",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3441",
-    "title": "우리벤처파트너스 채용공고",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-03T03:47:52+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3440",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3440",
-    "title": "\"\"접수기한 연장\"\" 키움인베스트먼트(주) 법무팀(컴플라이언스) 업무(육아휴직 대체인력) 채용",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-01T05:35:11+09:00",
     "company_type": "smb"
   },
   {
