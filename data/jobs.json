@@ -199,25 +199,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-400631",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/400631",
-    "title": "[CHAI CRE.W] HR기획 담당자(5년 ~ 10년)",
-    "company": "차이커뮤니케이션",
-    "location": "서울",
-    "deadline": "2026-12-13",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-30T01:34:36+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-400597",
     "source": "wanted",
     "source_label": "원티드",
