@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T19:26:12+09:00",
+  "updated_at": "2026-12-17T12:41:33+09:00",
   "schedule_kst": [
     "09:00",
     "13:00",
     "17:00"
   ],
   "version": "2.1",
-  "total_jobs": 246,
+  "total_jobs": 245,
   "review_jobs": 17
 }

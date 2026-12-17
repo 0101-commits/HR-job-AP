@@ -724,25 +724,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-401828",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/401828",
-    "title": "[SK biopharmaceuticals] 채용 담당자",
-    "company": "에스케이그룹 (SK)",
-    "location": "경기",
-    "deadline": "2026-12-16",
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-401730",
     "source": "wanted",
     "source_label": "원티드",
