@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T12:41:33+09:00",
+  "updated_at": "2026-12-17T19:39:27+09:00",
   "sources": [
     {
       "id": "jobflex",
@@ -71,7 +71,7 @@
       "id": "jibe",
       "label": "Aon (Jibe JSON)",
       "status": "ok",
-      "last_ok": "2026-12-17T12:41:04+09:00",
+      "last_ok": "2026-12-17T19:38:56+09:00",
       "current_count": 0,
       "count_history": [
         0,
@@ -148,7 +148,7 @@
       "id": "kakao",
       "label": "Kakao Careers",
       "status": "ok",
-      "last_ok": "2026-12-17T12:41:05+09:00",
+      "last_ok": "2026-12-17T19:38:58+09:00",
       "current_count": 3,
       "count_history": [
         3,
@@ -182,7 +182,7 @@
       "label": "원티드 안전망",
       "status": "fail",
       "last_ok": "2026-12-16T02:16:38+09:00",
-      "current_count": 223,
+      "current_count": 222,
       "count_history": [
         266,
         275,
@@ -225,7 +225,7 @@
       "id": "kvca",
       "label": "한국벤처캐피탈협회",
       "status": "ok",
-      "last_ok": "2026-12-17T12:41:27+09:00",
+      "last_ok": "2026-12-17T19:39:20+09:00",
       "current_count": 10,
       "count_history": [
         10,
@@ -247,7 +247,7 @@
       "id": "ksa",
       "label": "한국표준협회 채용정보",
       "status": "ok",
-      "last_ok": "2026-12-17T12:41:30+09:00",
+      "last_ok": "2026-12-17T19:39:24+09:00",
       "current_count": 10,
       "count_history": [
         10,
@@ -269,7 +269,7 @@
       "id": "khidi",
       "label": "한국보건산업진흥원 채용공고",
       "status": "ok",
-      "last_ok": "2026-12-17T12:41:33+09:00",
+      "last_ok": "2026-12-17T19:39:27+09:00",
       "current_count": 10,
       "count_history": [
         10,
