@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:08:11+09:00",
+  "updated_at": "2026-12-19T11:52:28+09:00",
   "sources": [
     {
       "id": "jobflex",
@@ -147,7 +147,7 @@
     {
       "id": "kakao",
       "label": "Kakao Careers",
-      "status": "ok",
+      "status": "fail",
       "last_ok": "2026-12-18T19:07:45+09:00",
       "current_count": 3,
       "count_history": [
@@ -164,7 +164,7 @@
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
-      "note": "갱신 성공"
+      "note": "수집 실패 — 직전값 유지: <urlopen error timed out>"
     },
     {
       "id": "saramin",
@@ -225,7 +225,7 @@
       "id": "kvca",
       "label": "한국벤처캐피탈협회",
       "status": "ok",
-      "last_ok": "2026-12-18T19:08:06+09:00",
+      "last_ok": "2026-12-19T11:52:23+09:00",
       "current_count": 10,
       "count_history": [
         10,
@@ -247,7 +247,7 @@
       "id": "ksa",
       "label": "한국표준협회 채용정보",
       "status": "ok",
-      "last_ok": "2026-12-18T19:08:09+09:00",
+      "last_ok": "2026-12-19T11:52:26+09:00",
       "current_count": 10,
       "count_history": [
         10,
@@ -269,7 +269,7 @@
       "id": "khidi",
       "label": "한국보건산업진흥원 채용공고",
       "status": "ok",
-      "last_ok": "2026-12-18T19:08:11+09:00",
+      "last_ok": "2026-12-19T11:52:28+09:00",
       "current_count": 10,
       "count_history": [
         10,
