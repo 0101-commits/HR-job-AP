@@ -1,5 +1,213 @@
 [
   {
+    "id": "kvca-3458",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3458",
+    "title": "대전투자금융(주) 직원 채용 재공고",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:53:16+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-404346",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/404346",
+    "title": "HR Business Partner (HRBP)",
+    "company": "뉴로퓨전",
+    "location": "경기",
+    "deadline": null,
+    "role": [
+      "BP"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-404222",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/404222",
+    "title": "Business Recruiter",
+    "company": "오픈에이아이(OpenAI)",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-404195",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/404195",
+    "title": "인사, 총무 매니저",
+    "company": "로민",
+    "location": "서울",
+    "deadline": "2027-01-31",
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-404192",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/404192",
+    "title": "Tech Recruiter",
+    "company": "로민",
+    "location": "서울",
+    "deadline": "2027-01-31",
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-404189",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/404189",
+    "title": "HRD 팀장 (8년 이상)",
+    "company": "디쉐어",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "HRD"
+    ],
+    "hr_confidence": "high",
+    "grade": "lead",
+    "exp_min": 8,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-404175",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/404175",
+    "title": "[SK keyfoundry] SK키파운드리 보상기획",
+    "company": "에스케이그룹 (SK)",
+    "location": "충북",
+    "deadline": "2026-12-27",
+    "role": [
+      "CB"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-404168",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/404168",
+    "title": "[SK bioscience] HRM",
+    "company": "에스케이그룹 (SK)",
+    "location": "인천",
+    "deadline": "2026-12-28",
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-404150",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/404150",
+    "title": "HRBP",
+    "company": "코인원(coinone)",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "BP"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-404094",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/404094",
+    "title": "채용 담당자 (Recruiter)",
+    "company": "커넥트웨이브",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
+    "id": "wanted-255472",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/255472",
+    "title": "Tech Recruiter(테크 리크루터)",
+    "company": "페이타랩(패스오더)",
+    "location": "서울",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-21T11:52:54+09:00",
+    "company_type": "smb"
+  },
+  {
     "id": "kvca-3456",
     "source": "kvca",
     "source_label": "한국벤처캐피탈협회",
@@ -126,25 +334,6 @@
     ],
     "hr_confidence": "review",
     "grade": "member",
-    "first_seen": "2026-12-18T11:56:04+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-403721",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/403721",
-    "title": "Manager of Recruiting, Senior Hiring",
-    "company": "맥킨지(McKinsey)",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-18T11:56:04+09:00",
     "company_type": "smb"
   },
@@ -586,25 +775,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-402450",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/402450",
-    "title": "[SK picglobal] SK피아이씨글로벌 HR",
-    "company": "에스케이그룹 (SK)",
-    "location": "울산",
-    "deadline": "2026-12-20",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-402401",
     "source": "wanted",
     "source_label": "원티드",
@@ -653,25 +823,6 @@
     "deadline": null,
     "role": [
       "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-402323",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/402323",
-    "title": "뷰티 브랜드 피플팀 채용 담당자 (1년계약)",
-    "company": "케이시크릿",
-    "location": "서울",
-    "deadline": "2027-01-07",
-    "role": [
-      "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
@@ -759,25 +910,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-402020",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/402020",
-    "title": "HRBP",
-    "company": "코인원(coinone)",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "BP"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-401974",
     "source": "wanted",
     "source_label": "원티드",
@@ -801,7 +933,7 @@
     "source": "wanted",
     "source_label": "원티드",
     "url": "https://www.wanted.co.kr/wd/401947",
-    "title": "HR&GA 담당자 Jr.",
+    "title": "인사총무 담당자",
     "company": "헤메코",
     "location": "서울",
     "deadline": null,
@@ -883,25 +1015,6 @@
     "deadline": null,
     "role": [
       "PAY"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-401730",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/401730",
-    "title": "Tech Recruiter",
-    "company": "로민",
-    "location": "서울",
-    "deadline": "2026-12-20",
-    "role": [
-      "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
@@ -1341,24 +1454,6 @@
     "company_type": "smb"
   },
   {
-    "id": "kvca-3445",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3445",
-    "title": "[안다아시아벤처스] 관리 부문(인턴) 채용 공고",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-04T07:31:14+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-400633",
     "source": "wanted",
     "source_label": "원티드",
@@ -1678,25 +1773,6 @@
       "TA",
       "HRD",
       "BP"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-399512",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/399512",
-    "title": "인사, 총무 매니저",
-    "company": "로민",
-    "location": "서울",
-    "deadline": "2026-12-20",
-    "role": [
-      "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
@@ -2373,25 +2449,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-390232",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/390232",
-    "title": "Recruiter(Operations)_3년 이상",
-    "company": "페이타랩(패스오더)",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": 3,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-375426",
     "source": "wanted",
     "source_label": "원티드",
@@ -2402,44 +2459,6 @@
     "deadline": null,
     "role": [
       "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-335498",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/335498",
-    "title": "Recruiter(Talent Sourcer)_5년 이상",
-    "company": "페이타랩(패스오더)",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": 5,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-335497",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/335497",
-    "title": "Recruiter(Operations)",
-    "company": "페이타랩(패스오더)",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
@@ -2466,26 +2485,6 @@
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
     "company_type": "smb"
-  },
-  {
-    "id": "wanted-283083",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/283083",
-    "title": "Tech Recruiter(테크 리크루터)",
-    "company": "페이타랩(패스오더)",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb",
-    "also_on": []
   },
   {
     "id": "wanted-45635",
@@ -2622,25 +2621,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-189892",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/189892",
-    "title": "Recruiter(Talent Sourcer)",
-    "company": "페이타랩(패스오더)",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-29T12:07:02+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-394130",
     "source": "wanted",
     "source_label": "원티드",
@@ -2674,25 +2654,6 @@
     "hr_confidence": "high",
     "grade": "member",
     "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-23T11:13:08+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-393874",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/393874",
-    "title": "[유아용품 브랜드] 경영지원 매니저 (인사·총무 체계 구축 / 2년 이상)",
-    "company": "엔젤앤비",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": 2,
     "exp_max": null,
     "first_seen": "2026-10-23T11:13:08+09:00",
     "company_type": "smb"
