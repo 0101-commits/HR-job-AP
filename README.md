@@ -16,6 +16,8 @@
 
 ## 로컬 실행
 
+아래 명령은 Windows 기준입니다. 맥에는 `python` 명령이 없으므로 터미널에서 `python` 대신 `python3`을 씁니다.
+
 ```powershell
 python -m http.server 8000
 ```
