@@ -1,5 +1,23 @@
 [
   {
+    "id": "kvca-3462",
+    "source": "kvca",
+    "source_label": "한국벤처캐피탈협회",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3462",
+    "title": "(주)솔리더스인베스트먼트 투자팀 채용공고",
+    "company": "한국벤처캐피탈협회",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "lead",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-24T20:00:29+09:00",
+    "company_type": "smb"
+  },
+  {
     "id": "kofia-43687",
     "source": "kofia",
     "source_label": "금융투자협회",
@@ -1726,24 +1744,6 @@
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-11T21:30:40+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kvca-3450",
-    "source": "kvca",
-    "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3450",
-    "title": "한국벤처캐피탈협회 2026년도 제8차 직원 채용",
-    "company": "한국벤처캐피탈협회",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-12-10T20:46:52+09:00",
     "company_type": "smb"
   },
   {
