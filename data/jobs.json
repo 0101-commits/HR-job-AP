@@ -2217,25 +2217,6 @@
     "company_type": "smb"
   },
   {
-    "id": "wanted-398049",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/398049",
-    "title": "[대장사랑] HR 담당자",
-    "company": "미궁365",
-    "location": "서울",
-    "deadline": "2026-12-26",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
     "id": "wanted-397830",
     "source": "wanted",
     "source_label": "원티드",
