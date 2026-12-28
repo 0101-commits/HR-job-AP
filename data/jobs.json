@@ -1,5 +1,283 @@
 [
   {
+    "id": "wanted-189892",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/189892",
+    "title": "Recruiter(Talent Sourcer)",
+    "company": "페이타랩(패스오더)",
+    "location": "서울",
+    "deadline": null,
+    "exp_min": 3,
+    "exp_max": 4,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43715",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43715",
+    "title": "PIB부(부서장) 채용 공고",
+    "company": "IBK투자증권",
+    "deadline": null,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "review",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43714",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43714",
+    "title": "[한양증권] FI전략센터 영업직무 및 세틀직원 채용 공고",
+    "company": "한양증권",
+    "deadline": null,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "review",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43713",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43713",
+    "title": "[유안타증권] 신탁솔루션팀 신입/경력직원 채용(~1/12)",
+    "company": "유안타증권",
+    "deadline": "2027-01-12",
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "review",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43712",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43712",
+    "title": "퍼시픽자산운용(운용본부 펀드회계팀)채용 공고의 건",
+    "company": "퍼시픽자산운용",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43711",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43711",
+    "title": "퍼시픽자산운용(투자2본부 2팀) 채용공고",
+    "company": "퍼시픽자산운용",
+    "deadline": null,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "review",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43710",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43710",
+    "title": "퍼시픽자산운용 (투자2본부 3팀)채용 공고의 건",
+    "company": "퍼시픽자산운용",
+    "deadline": null,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_min": null,
+    "exp_max": null,
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43709",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43709",
+    "title": "CM2부(채권 세일즈 및 세틀) 채용 공고",
+    "company": "IBK투자증권",
+    "deadline": null,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "review",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43708",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43708",
+    "title": "[우리자산운용] 대체투자부문별 경력직 채용공고(~1/10 : 기간연장)",
+    "company": "우리자산운용",
+    "deadline": "2027-01-10",
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "review",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43707",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43707",
+    "title": "[에이펙스자산운용] 투자운용본부 채용공고",
+    "company": "에이펙스자산운용",
+    "deadline": null,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "review",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "kofia-43706",
+    "source": "kofia",
+    "source_label": "금융투자협회",
+    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43706",
+    "title": "[아스트라자산운용] 주식운용본부 운용역 경력(과장급 이하) 채용 공고",
+    "company": "아스트라자산운용",
+    "deadline": null,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "review",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:42+09:00",
+    "company_type": null
+  },
+  {
+    "id": "wanted-405300",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/405300",
+    "title": "인사총무 담당",
+    "company": "아이트럭",
+    "location": "서울",
+    "deadline": null,
+    "exp_min": 2,
+    "exp_max": 5,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:41+09:00",
+    "company_type": null
+  },
+  {
+    "id": "wanted-405275",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/405275",
+    "title": "HR 담당자",
+    "company": "크리드네트웍스",
+    "location": "서울",
+    "deadline": null,
+    "exp_min": 3,
+    "exp_max": 7,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "first_seen": "2026-12-28T19:34:41+09:00",
+    "company_type": null
+  },
+  {
+    "id": "wanted-405232",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/405232",
+    "title": "Head of People & Culture (인사 리드)",
+    "company": "바로팜",
+    "location": "서울",
+    "deadline": "2027-02-28",
+    "exp_min": 10,
+    "exp_max": 20,
+    "role": [
+      "OD"
+    ],
+    "hr_confidence": "high",
+    "grade": "lead",
+    "first_seen": "2026-12-28T19:34:41+09:00",
+    "company_type": null
+  },
+  {
+    "id": "wanted-405226",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/405226",
+    "title": "[대장사랑] HR 팀장",
+    "company": "미궁365",
+    "location": "서울",
+    "deadline": "2027-01-31",
+    "exp_min": 6,
+    "exp_max": 12,
+    "role": [
+      "HRM"
+    ],
+    "hr_confidence": "high",
+    "grade": "lead",
+    "first_seen": "2026-12-28T19:34:41+09:00",
+    "company_type": null
+  },
+  {
+    "id": "wanted-405095",
+    "source": "wanted",
+    "source_label": "원티드",
+    "url": "https://www.wanted.co.kr/wd/405095",
+    "title": "HR 매니저(채용·인사) (5년 이상)",
+    "company": "노벨라스튜디오",
+    "location": "서울",
+    "deadline": null,
+    "exp_min": 5,
+    "role": [
+      "TA"
+    ],
+    "hr_confidence": "high",
+    "grade": "member",
+    "exp_max": null,
+    "first_seen": "2026-12-28T19:34:41+09:00",
+    "company_type": null
+  },
+  {
     "id": "wanted-405135",
     "source": "wanted",
     "source_label": "원티드",
@@ -8,15 +286,15 @@
     "company": "에임드",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
+    "exp_max": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-405123",
@@ -27,15 +305,15 @@
     "company": "모비콘텐츠테크",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-405107",
@@ -46,15 +324,15 @@
     "company": "에이블런",
     "location": "서울",
     "deadline": "2027-01-31",
+    "exp_min": 0,
+    "exp_max": 1,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404983",
@@ -65,15 +343,15 @@
     "company": "이노아이",
     "location": "경기",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 7,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404961",
@@ -84,15 +362,16 @@
     "company": "우리에프아이에스(우리FIS)",
     "location": "서울",
     "deadline": "2027-01-04",
+    "exp_min": 4,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_group": "우리금융",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-404945",
@@ -103,13 +382,16 @@
     "company": "쿠팡",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
+    "exp_max": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "mid",
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_group": "쿠팡",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-404885",
@@ -120,15 +402,15 @@
     "company": "파마리서치",
     "location": "경기",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404870",
@@ -139,16 +421,16 @@
     "company": "누비랩",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 10,
     "role": [
       "TA",
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404855",
@@ -159,16 +441,16 @@
     "company": "노보 노디스크(Novo Nordisk)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 15,
     "role": [
       "HRD",
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404807",
@@ -179,13 +461,15 @@
     "company": "코니바이에린",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
+    "exp_max": 12,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404805",
@@ -196,15 +480,15 @@
     "company": "윗유",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404797",
@@ -215,16 +499,17 @@
     "company": "에스케이그룹 (SK)",
     "location": "서울",
     "deadline": "2027-01-22",
+    "exp_min": 4,
     "role": [
       "TA",
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_group": "SK",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-404770",
@@ -235,15 +520,15 @@
     "company": "엘브이엠에이치(LVMH)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-28T15:03:57+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "kvca-3463",
@@ -261,7 +546,7 @@
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-28T12:37:50+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "kvca-3462",
@@ -275,9 +560,9 @@
       "HRM"
     ],
     "hr_confidence": "review",
-    "grade": "lead",
+    "grade": "member",
     "first_seen": "2026-12-24T20:00:29+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "kvca-3461",
@@ -293,24 +578,27 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-23T00:22:49+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404643",
     "source": "wanted",
     "source_label": "원티드",
     "url": "https://www.wanted.co.kr/wd/404643",
-    "title": "EX Manager (6년 이상)",
+    "title": "HR Manager (조직문화·평가보상)(6년 이상)",
     "company": "유닛블랙",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
+    "exp_max": 13,
     "role": [
-      "HRM"
+      "CB",
+      "OD"
     ],
-    "hr_confidence": "review",
+    "hr_confidence": "high",
     "grade": "mid",
     "first_seen": "2026-12-23T00:22:27+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404637",
@@ -321,13 +609,14 @@
     "company": "와트니",
     "location": "경기",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-23T00:22:27+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404517",
@@ -338,15 +627,15 @@
     "company": "맥킨리라이스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-23T00:22:27+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404454",
@@ -357,15 +646,15 @@
     "company": "생과방",
     "location": "서울",
     "deadline": "2027-03-21",
+    "exp_min": 5,
+    "exp_max": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-23T00:22:27+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404422",
@@ -376,15 +665,15 @@
     "company": "우아한청년들",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 10,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-23T00:22:27+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-390232",
@@ -395,15 +684,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 3,
-    "exp_max": null,
     "first_seen": "2026-12-23T00:22:27+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-335498",
@@ -414,15 +703,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 5,
-    "exp_max": null,
     "first_seen": "2026-12-23T00:22:27+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-335497",
@@ -433,15 +722,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 2,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-23T00:22:27+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-283083",
@@ -452,15 +741,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
+    "exp_max": 15,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-23T00:22:27+09:00",
-    "company_type": "smb",
+    "company_type": null,
     "also_on": []
   },
   {
@@ -477,7 +766,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-21T20:17:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "kvca-3459",
@@ -493,7 +782,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-21T20:17:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "kvca-3458",
@@ -509,7 +798,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-21T11:53:16+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404222",
@@ -520,15 +809,15 @@
     "company": "오픈에이아이(OpenAI)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-21T11:52:54+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404195",
@@ -539,15 +828,15 @@
     "company": "로민",
     "location": "서울",
     "deadline": "2027-01-31",
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-21T11:52:54+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404192",
@@ -558,15 +847,15 @@
     "company": "로민",
     "location": "서울",
     "deadline": "2027-01-31",
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-21T11:52:54+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404189",
@@ -577,15 +866,15 @@
     "company": "디쉐어",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": 8,
     "exp_max": null,
     "first_seen": "2026-12-21T11:52:54+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404168",
@@ -596,15 +885,16 @@
     "company": "에스케이그룹 (SK)",
     "location": "인천",
     "deadline": "2026-12-28",
+    "exp_min": 3,
+    "exp_max": 7,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-21T11:52:54+09:00",
-    "company_type": "smb"
+    "company_group": "SK",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-404150",
@@ -615,15 +905,15 @@
     "company": "코인원(coinone)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 11,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-21T11:52:54+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-404094",
@@ -634,15 +924,15 @@
     "company": "커넥트웨이브",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-21T11:52:54+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "kvca-3456",
@@ -658,7 +948,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-18T11:56:26+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-323506",
@@ -669,15 +959,15 @@
     "company": "힐링페이퍼(강남언니)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 1,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-18T11:56:05+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403955",
@@ -688,15 +978,15 @@
     "company": "젭(zep)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-18T11:56:04+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403923",
@@ -707,15 +997,16 @@
     "company": "티맵모빌리티",
     "location": "서울",
     "deadline": null,
+    "exp_min": 12,
+    "exp_max": 22,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-18T11:56:04+09:00",
-    "company_type": "smb"
+    "company_group": "SK",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-403772",
@@ -726,15 +1017,15 @@
     "company": "슈퍼진",
     "location": "경기",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 3,
     "exp_max": null,
     "first_seen": "2026-12-18T11:56:04+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403745",
@@ -745,15 +1036,15 @@
     "company": "에이에스엠엘(ASML)",
     "location": "경기",
     "deadline": null,
+    "exp_min": 10,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-18T11:56:04+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403737",
@@ -770,7 +1061,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-18T11:56:04+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403696",
@@ -781,15 +1072,15 @@
     "company": "마플코퍼레이션(Marpple)",
     "location": "서울",
     "deadline": "2027-01-16",
+    "exp_min": 7,
+    "exp_max": 14,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-18T11:56:04+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403587",
@@ -800,15 +1091,15 @@
     "company": "피닉스랩 서울지점",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
+    "exp_max": 10,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-18T11:56:04+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403540",
@@ -819,15 +1110,15 @@
     "company": "라이온하트스튜디오",
     "location": "경기",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-18T11:56:04+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "kvca-3455",
@@ -843,7 +1134,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-16T19:26:06+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "kvca-3454",
@@ -859,7 +1150,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-16T02:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403480",
@@ -870,16 +1161,16 @@
     "company": "딥다이브",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
     "role": [
       "TA",
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403461",
@@ -890,15 +1181,15 @@
     "company": "뮤직카우(MUSICOW)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403311",
@@ -909,15 +1200,15 @@
     "company": "라이엇게임즈(Riot Games)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403307",
@@ -928,13 +1219,14 @@
     "company": "아마존(Amazon)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403131",
@@ -945,16 +1237,16 @@
     "company": "똑똑플란트치과의원",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 1,
     "role": [
       "HRM",
       "PAY"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-403129",
@@ -965,15 +1257,15 @@
     "company": "스마일샤크",
     "location": "서울",
     "deadline": "2027-01-31",
+    "exp_min": 0,
+    "exp_max": 2,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402993",
@@ -984,15 +1276,15 @@
     "company": "인플루디오",
     "location": "서울",
     "deadline": "2026-12-31",
+    "exp_min": 2,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 2,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402933",
@@ -1003,16 +1295,16 @@
     "company": "한국결제네트웍스유한회사",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 10,
     "role": [
       "TA",
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402690",
@@ -1023,15 +1315,15 @@
     "company": "월급쟁이부자들",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 1,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402643",
@@ -1042,15 +1334,15 @@
     "company": "코자",
     "location": "서울",
     "deadline": null,
+    "exp_min": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402628",
@@ -1061,15 +1353,15 @@
     "company": "메르세데스-벤츠(Mercedes-Benz)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402565",
@@ -1080,15 +1372,15 @@
     "company": "게임듀오",
     "location": "경기",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 2,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402555",
@@ -1099,15 +1391,15 @@
     "company": "크로스이엔에프",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402503",
@@ -1118,15 +1410,15 @@
     "company": "베이글코드(Bagelcode)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402486",
@@ -1137,15 +1429,15 @@
     "company": "블리츠다이나믹스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 1,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402481",
@@ -1156,15 +1448,15 @@
     "company": "플라잎",
     "location": "경기",
     "deadline": "2027-02-01",
+    "exp_min": 3,
+    "exp_max": 8,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402401",
@@ -1175,15 +1467,15 @@
     "company": "애자일소다",
     "location": "서울",
     "deadline": "2027-01-31",
+    "exp_min": 1,
+    "exp_max": 4,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402359",
@@ -1194,15 +1486,15 @@
     "company": "그란데클립코리아",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 1,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402346",
@@ -1213,15 +1505,15 @@
     "company": "마이노멀컴퍼니",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402303",
@@ -1232,15 +1524,15 @@
     "company": "에프엔에스",
     "location": "경기",
     "deadline": "2027-01-08",
+    "exp_min": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "lead",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402215",
@@ -1251,16 +1543,16 @@
     "company": "컬리",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
     "role": [
       "HRD",
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402099",
@@ -1271,15 +1563,15 @@
     "company": "달파",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-402064",
@@ -1290,16 +1582,16 @@
     "company": "아파트멘터리",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 5,
     "role": [
       "CB",
       "PAY"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401974",
@@ -1310,15 +1602,15 @@
     "company": "와트니",
     "location": "경기",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401947",
@@ -1329,15 +1621,15 @@
     "company": "헤메코",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401942",
@@ -1348,15 +1640,15 @@
     "company": "위시켓",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 10,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 5,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401938",
@@ -1367,15 +1659,15 @@
     "company": "위시켓",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 5,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 2,
-    "exp_max": 5,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401906",
@@ -1386,15 +1678,15 @@
     "company": "에이블게임즈",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
+    "exp_max": 7,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401834",
@@ -1405,15 +1697,15 @@
     "company": "이우소프트",
     "location": "경기",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 3,
     "role": [
       "PAY"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401653",
@@ -1424,15 +1716,15 @@
     "company": "토스씨엑스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401587",
@@ -1443,15 +1735,15 @@
     "company": "키네마스터",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 9,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401494",
@@ -1462,15 +1754,15 @@
     "company": "앱솔브랩(셀리맥스)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401372",
@@ -1481,15 +1773,15 @@
     "company": "아렌시아",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401340",
@@ -1500,15 +1792,15 @@
     "company": "팜에이스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 7,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401285",
@@ -1519,15 +1811,15 @@
     "company": "크리스틴컴퍼니",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
+    "exp_max": 6,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401123",
@@ -1538,16 +1830,16 @@
     "company": "렛유인에듀",
     "location": "서울",
     "deadline": "2026-12-31",
+    "exp_min": 2,
+    "exp_max": 3,
     "role": [
       "TA",
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-401009",
@@ -1558,15 +1850,15 @@
     "company": "엔비티(NBT)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
+    "exp_max": 16,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400992",
@@ -1577,15 +1869,15 @@
     "company": "더스크랙",
     "location": "서울",
     "deadline": "2026-12-31",
+    "exp_min": 1,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400974",
@@ -1596,15 +1888,15 @@
     "company": "워트인텔리전스",
     "location": "서울",
     "deadline": "2027-01-15",
+    "exp_min": 8,
     "role": [
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400893",
@@ -1615,15 +1907,15 @@
     "company": "밀도",
     "location": "서울",
     "deadline": "2026-12-31",
+    "exp_min": 3,
+    "exp_max": 7,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400833",
@@ -1634,15 +1926,15 @@
     "company": "샤넬(Chanel)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
+    "exp_max": 10,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-395126",
@@ -1653,15 +1945,16 @@
     "company": "현대오토에버",
     "location": "서울",
     "deadline": "2026-12-28",
+    "exp_min": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_group": "현대차",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-389223",
@@ -1672,15 +1965,15 @@
     "company": "링글잉글리시에듀케이션서비스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 3,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-376361",
@@ -1691,15 +1984,15 @@
     "company": "하이퍼리즘",
     "location": "서울",
     "deadline": null,
+    "exp_min": 10,
+    "exp_max": 20,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-341318",
@@ -1710,15 +2003,15 @@
     "company": "테이텀",
     "location": "서울",
     "deadline": "2027-01-31",
+    "exp_min": 3,
+    "exp_max": 8,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 5,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:16:38+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "kvca-3453",
@@ -1736,7 +2029,7 @@
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-11T21:30:40+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400633",
@@ -1747,15 +2040,15 @@
     "company": "바잉스퀘어",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-30T01:34:36+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400590",
@@ -1766,15 +2059,15 @@
     "company": "딥다이브",
     "location": "서울",
     "deadline": "2026-12-31",
+    "exp_min": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-30T01:34:36+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400589",
@@ -1785,16 +2078,16 @@
     "company": "딥다이브",
     "location": "서울",
     "deadline": "2026-12-31",
+    "exp_min": 7,
+    "exp_max": 14,
     "role": [
       "HRD",
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-30T01:34:36+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400575",
@@ -1805,15 +2098,15 @@
     "company": "휴먼컨설팅그룹",
     "location": "경기",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "PAY"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-30T01:34:36+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-358981",
@@ -1824,15 +2117,15 @@
     "company": "아임웹",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-30T01:34:36+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-339849",
@@ -1843,35 +2136,16 @@
     "company": "레브잇",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 7,
     "role": [
       "TA",
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-30T01:34:36+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-400184",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/400184",
-    "title": "People팀 HR·GA 팀원",
-    "company": "파마브로스",
-    "location": "서울",
-    "deadline": "2026-12-31",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-26T14:41:08+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400131",
@@ -1882,15 +2156,15 @@
     "company": "코딧(CODITCorp.)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 1,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-26T14:41:08+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400092",
@@ -1901,15 +2175,15 @@
     "company": "틱톡(TikTok)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-25T14:50:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-400090",
@@ -1920,16 +2194,16 @@
     "company": "넷플릭스(Netflix)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
     "role": [
       "TA",
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-25T14:50:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-399968",
@@ -1940,15 +2214,15 @@
     "company": "네오심플릭스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-25T14:50:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-399753",
@@ -1959,15 +2233,15 @@
     "company": "더파운더즈",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-399538",
@@ -1978,15 +2252,15 @@
     "company": "딜리버리랩",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-399536",
@@ -1997,6 +2271,8 @@
     "company": "로아이",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 8,
     "role": [
       "TA",
       "HRD",
@@ -2004,10 +2280,8 @@
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-399486",
@@ -2018,15 +2292,15 @@
     "company": "휴먼컨설팅그룹",
     "location": "경기",
     "deadline": null,
+    "exp_min": 6,
+    "exp_max": 13,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-399366",
@@ -2037,15 +2311,15 @@
     "company": "몬드리안에이아이",
     "location": "인천",
     "deadline": null,
+    "exp_min": 7,
+    "exp_max": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-399359",
@@ -2056,16 +2330,16 @@
     "company": "어댑트(adaptInc.)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
+    "exp_max": 6,
     "role": [
       "TA",
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-399351",
@@ -2076,15 +2350,15 @@
     "company": "네오커스",
     "location": "서울",
     "deadline": "2026-12-31",
+    "exp_min": 5,
+    "exp_max": 7,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-24T16:17:42+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-398734",
@@ -2095,15 +2369,15 @@
     "company": "톤28",
     "location": "경기",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 3,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-398567",
@@ -2114,15 +2388,15 @@
     "company": "인딥에이아이",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 6,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-398443",
@@ -2133,15 +2407,15 @@
     "company": "비케이브",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 8,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-398335",
@@ -2152,15 +2426,15 @@
     "company": "애드쉴드",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-398333",
@@ -2171,15 +2445,15 @@
     "company": "티냅스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": 7,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-398238",
@@ -2190,15 +2464,15 @@
     "company": "피아이코퍼레이션",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 6,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-398127",
@@ -2209,15 +2483,15 @@
     "company": "자리컴퍼니",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-398085",
@@ -2228,15 +2502,15 @@
     "company": "엘리스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397830",
@@ -2247,15 +2521,15 @@
     "company": "라포랩스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
+    "exp_max": 14,
     "role": [
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397821",
@@ -2266,15 +2540,15 @@
     "company": "라포랩스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397806",
@@ -2285,15 +2559,15 @@
     "company": "컴포즈커피",
     "location": "서울",
     "deadline": null,
+    "exp_min": 10,
+    "exp_max": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397702",
@@ -2304,15 +2578,15 @@
     "company": "로앤컴퍼니(lawtalk)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397651",
@@ -2323,15 +2597,15 @@
     "company": "엘브이엠에이치(LVMH)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 10,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397452",
@@ -2342,15 +2616,15 @@
     "company": "피유엠피(PUMP/씽씽)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397420",
@@ -2361,15 +2635,15 @@
     "company": "팀스파르타",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397272",
@@ -2380,15 +2654,15 @@
     "company": "피알티엔",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 11,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397059",
@@ -2399,15 +2673,15 @@
     "company": "이터널그룹",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 8,
     "role": [
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-397002",
@@ -2418,15 +2692,16 @@
     "company": "크래프톤(Krafton)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 2,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_group": "크래프톤",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-396578",
@@ -2437,15 +2712,15 @@
     "company": "아마존(Amazon)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb",
+    "company_type": null,
     "also_on": []
   },
   {
@@ -2457,15 +2732,15 @@
     "company": "에프앤엘코퍼레이션",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-395790",
@@ -2476,15 +2751,15 @@
     "company": "위로보틱스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "PAY"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-395713",
@@ -2495,15 +2770,15 @@
     "company": "콘텐츠테크놀로지스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-395491",
@@ -2514,15 +2789,15 @@
     "company": "아렌시아",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
+    "exp_max": 15,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-375426",
@@ -2533,15 +2808,15 @@
     "company": "클래시스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-317653",
@@ -2552,15 +2827,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 11,
+    "exp_max": 20,
     "role": [
       "CB"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 11,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-45635",
@@ -2571,35 +2846,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 7,
     "role": [
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-11-19T01:46:28+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kakao-P-14581",
-    "source": "kakao",
-    "source_label": "카카오 careers",
-    "url": "https://careers.kakao.com/jobs/P-14581",
-    "title": "생성형 모델 Research Engineer (Post-training) (신입/경력)",
-    "company": "카카오",
-    "company_group": "카카오",
-    "description": "저희 조직은 이미지·영상 생성 모델을 연구·개발하고, 이를 카카오 및 그룹사의 서비스에 필요한 기능으로 확장하는 역할을 수행합니다. 모델의 기본 성능을 높이는 동시에 서비스별 요구사항에 맞춰 특화 기능과 생성 품질을 개선하고, 실제 서비스에 적용할 수 있는 파이프라인을 설계하고 구현합니다. 이러한 AI 기술을 바탕으로 기존 업무의 효율성을 높이고 새로운 사업 기회를 넓히는 것이 조직의 핵심 미션입니다. 모델의 학습과 성능 개선부터 서비스 적용까지, 기술의 가능성을 실제 활용 가치로 연결할 동료를 찾습니다.  참고) 연구결과 * 논문",
-    "deadline": null,
-    "role": [
-      "HRD"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-04T20:39:36+09:00",
-    "company_type": "enterprise"
+    "company_type": null
   },
   {
     "id": "wanted-395095",
@@ -2610,15 +2865,15 @@
     "company": "니어스랩",
     "location": "서울",
     "deadline": null,
+    "exp_min": 10,
+    "exp_max": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-29T12:07:02+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-394843",
@@ -2629,15 +2884,15 @@
     "company": "일레븐코퍼레이션",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
+    "exp_max": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-29T12:07:02+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-394445",
@@ -2648,15 +2903,15 @@
     "company": "버핏서울",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-29T12:07:02+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-394363",
@@ -2667,15 +2922,15 @@
     "company": "엘브이엠에이치(LVMH)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-29T12:07:02+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-394130",
@@ -2686,15 +2941,15 @@
     "company": "머스트잇",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-23T11:13:08+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-394084",
@@ -2705,15 +2960,15 @@
     "company": "원티드랩",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-23T11:13:08+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-393331",
@@ -2724,15 +2979,15 @@
     "company": "애드쉴드",
     "location": "서울",
     "deadline": null,
+    "exp_min": 4,
+    "exp_max": 10,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-23T11:13:08+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-393154",
@@ -2743,13 +2998,14 @@
     "company": "닥터블릿헬스케어",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-10-23T11:13:08+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-393060",
@@ -2760,15 +3016,15 @@
     "company": "스펙터",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-23T11:13:08+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-392431",
@@ -2779,15 +3035,16 @@
     "company": "에스케이그룹 (SK)",
     "location": "경북",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_group": "SK",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-392309",
@@ -2798,13 +3055,15 @@
     "company": "이그니스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 8,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "mid",
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-392302",
@@ -2815,15 +3074,15 @@
     "company": "레브잇",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 1,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-392134",
@@ -2834,15 +3093,15 @@
     "company": "넥스트챕터(NextChapter)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-392075",
@@ -2853,15 +3112,15 @@
     "company": "아멜리글로벌",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-392020",
@@ -2872,13 +3131,15 @@
     "company": "맥킨지(McKinsey)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_group": "McKinsey",
+    "company_type": "consulting"
   },
   {
     "id": "wanted-391773",
@@ -2889,15 +3150,15 @@
     "company": "서울쿠키컴퍼니",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-391440",
@@ -2908,15 +3169,15 @@
     "company": "버핏서울",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-391238",
@@ -2927,15 +3188,15 @@
     "company": "홀리데이로보틱스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 6,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-391034",
@@ -2946,15 +3207,15 @@
     "company": "캔디드",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-390753",
@@ -2965,15 +3226,15 @@
     "company": "로앤컴퍼니(lawtalk)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 9,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-390738",
@@ -2984,15 +3245,15 @@
     "company": "휴머스온",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-390615",
@@ -3003,15 +3264,15 @@
     "company": "이지스엔터프라이즈",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 8,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-389811",
@@ -3022,15 +3283,15 @@
     "company": "딜리버리랩",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 8,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-389669",
@@ -3041,15 +3302,15 @@
     "company": "에이유브랜즈",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 5,
-    "exp_max": 10,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-389474",
@@ -3060,15 +3321,15 @@
     "company": "앱노트",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
+    "exp_max": 13,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-389358",
@@ -3079,15 +3340,15 @@
     "company": "인터엑스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 11,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-388953",
@@ -3098,15 +3359,15 @@
     "company": "사이클컴퍼니 ",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 2,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-388915",
@@ -3117,15 +3378,15 @@
     "company": "넷플릭스(Netflix)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-388637",
@@ -3136,13 +3397,14 @@
     "company": "테슬라(Tesla)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-388221",
@@ -3153,15 +3415,15 @@
     "company": "넥스트챕터(NextChapter)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-387436",
@@ -3172,15 +3434,16 @@
     "company": "하이브(HYBE)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "ER"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_group": "하이브",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-387114",
@@ -3191,15 +3454,15 @@
     "company": "화이트큐브",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
+    "exp_max": 12,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-387104",
@@ -3210,15 +3473,15 @@
     "company": "에이비일팔공(AB180)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-386709",
@@ -3229,15 +3492,16 @@
     "company": "딜로이트(Deloitte)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_group": "딜로이트",
+    "company_type": "consulting"
   },
   {
     "id": "wanted-386706",
@@ -3248,15 +3512,16 @@
     "company": "딜로이트(Deloitte)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
+    "exp_max": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_group": "딜로이트",
+    "company_type": "consulting"
   },
   {
     "id": "wanted-386649",
@@ -3267,13 +3532,14 @@
     "company": "엘브이엠에이치(LVMH)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-386455",
@@ -3284,15 +3550,15 @@
     "company": "샤넬(Chanel)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-386059",
@@ -3303,15 +3569,15 @@
     "company": "미소(miso)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-385959",
@@ -3322,15 +3588,15 @@
     "company": "넷플릭스(Netflix)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 10,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-385433",
@@ -3341,15 +3607,15 @@
     "company": "셀타스퀘어",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 13,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-385307",
@@ -3360,15 +3626,16 @@
     "company": "쿠팡",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
+    "exp_max": 14,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_group": "쿠팡",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-384127",
@@ -3379,15 +3646,16 @@
     "company": "하이브(HYBE)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 10,
+    "exp_max": 19,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_group": "하이브",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-384067",
@@ -3398,16 +3666,16 @@
     "company": "코니바이에린",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
     "role": [
       "HRD",
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-383862",
@@ -3418,15 +3686,15 @@
     "company": "토스씨엑스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-383750",
@@ -3437,15 +3705,15 @@
     "company": "라이너(Liner)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-383660",
@@ -3456,15 +3724,15 @@
     "company": "토스씨엑스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-383394",
@@ -3475,6 +3743,7 @@
     "company": "트리노드",
     "location": "부산",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "TA",
       "HRD",
@@ -3482,10 +3751,9 @@
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 2,
     "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-368640",
@@ -3496,15 +3764,15 @@
     "company": "와이텐플러스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-363012",
@@ -3515,15 +3783,15 @@
     "company": "온더플래닛",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
+    "exp_max": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-189915",
@@ -3534,15 +3802,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
+    "exp_max": 15,
     "role": [
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 8,
-    "exp_max": null,
     "first_seen": "2026-10-17T17:05:31+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "ksa-1590767",
@@ -3558,47 +3826,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-10-12T20:23:32+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "kakao-P-14558",
-    "source": "kakao",
-    "source_label": "카카오 careers",
-    "url": "https://careers.kakao.com/jobs/P-14558",
-    "title": "LLM Research Engineer (Post-training) (신입/경력)",
-    "company": "카카오",
-    "company_group": "카카오",
-    "description": "Language Model Training팀은 카카오의 자체 Large Language Model인 Kanana를 A부터 Z까지 연구 및 개발하고, 이를 기반으로 카카오의 여러 서비스에 기여하고 있습니다. 자체 언어모델인 Kanana를 최고수준으로 개발하고싶은 분들의 지원을 기다립니다.  참고) 연구결과 * 논문   - Let's Scale Step by Step: Compute-Efficient Hyperparameter Transfer for Large-Scale Mixture-of-Experts   - Mixture-Train",
-    "deadline": null,
-    "role": [
-      "HRD"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-02T19:05:47+09:00",
-    "company_type": "enterprise"
-  },
-  {
-    "id": "kakao-P-14559",
-    "source": "kakao",
-    "source_label": "카카오 careers",
-    "url": "https://careers.kakao.com/jobs/P-14559",
-    "title": "LLM Research Engineer (Pre-training) (신입/경력)",
-    "company": "카카오",
-    "company_group": "카카오",
-    "description": "Language Model Training팀은 카카오의 자체 Large Language Model인 Kanana를 A부터 Z까지 연구 및 개발하고, 이를 기반으로 카카오의 여러 서비스에 기여하고 있습니다. 자체 언어모델인 Kanana를 최고수준으로 개발하고싶은 분들의 지원을 기다립니다.  참고) 연구결과 * 논문   - Let's Scale Step by Step: Compute-Efficient Hyperparameter Transfer for Large-Scale Mixture-of-Experts   - Mixture-Train",
-    "deadline": null,
-    "role": [
-      "HRD"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-10-02T19:05:47+09:00",
-    "company_type": "enterprise"
+    "company_type": null
   },
   {
     "id": "ksa-1590743",
@@ -3614,7 +3842,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-09-29T19:10:55+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "ksa-1590681",
@@ -3630,7 +3858,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-31T19:10:19+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-381324",
@@ -3641,15 +3869,15 @@
     "company": "슈프리마",
     "location": "경기",
     "deadline": "2026-12-31",
+    "exp_min": 7,
+    "exp_max": 10,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-23T13:25:09+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "ksa-1590645",
@@ -3665,7 +3893,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-13T14:54:14+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "ksa-1590355",
@@ -3681,7 +3909,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-13T14:54:14+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "ksa-1590129",
@@ -3697,7 +3925,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-13T14:54:14+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "ksa-1590101",
@@ -3713,7 +3941,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-13T14:54:14+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "ksa-1590019",
@@ -3729,7 +3957,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-13T14:54:14+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "ksa-1439929",
@@ -3745,7 +3973,7 @@
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-13T14:54:14+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-296896",
@@ -3756,15 +3984,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 6,
-    "exp_max": null,
     "first_seen": "2026-08-13T14:53:23+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-380194",
@@ -3775,13 +4003,14 @@
     "company": "글로벌모터서비스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-379994",
@@ -3792,15 +4021,15 @@
     "company": "선영회계법인",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 6,
     "role": [
       "PAY"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-379118",
@@ -3811,15 +4040,15 @@
     "company": "테슬라(Tesla)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 7,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-378221",
@@ -3830,16 +4059,16 @@
     "company": "에이비일팔공(AB180)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 8,
     "role": [
       "TA",
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-378186",
@@ -3850,16 +4079,17 @@
     "company": "하이브(HYBE)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
+    "exp_max": 12,
     "role": [
       "HRD",
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_group": "하이브",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-377864",
@@ -3870,15 +4100,15 @@
     "company": "알로스타",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-376811",
@@ -3889,15 +4119,15 @@
     "company": "아파트멘터리",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-376290",
@@ -3908,15 +4138,16 @@
     "company": "하이브(HYBE)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_group": "하이브",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-376218",
@@ -3927,15 +4158,16 @@
     "company": "하이브(HYBE)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
+    "exp_max": 13,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_group": "하이브",
+    "company_type": "enterprise"
   },
   {
     "id": "wanted-376196",
@@ -3946,15 +4178,15 @@
     "company": "이팝소프트(말해보카)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-375875",
@@ -3965,15 +4197,15 @@
     "company": "메라키플레이스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
+    "exp_max": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-375250",
@@ -3984,15 +4216,15 @@
     "company": "더파운더즈",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-374798",
@@ -4003,16 +4235,16 @@
     "company": "메라키플레이스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "TA",
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-374003",
@@ -4023,16 +4255,16 @@
     "company": "고위드",
     "location": "서울",
     "deadline": null,
+    "exp_min": 2,
+    "exp_max": 6,
     "role": [
       "TA",
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-373577",
@@ -4043,15 +4275,15 @@
     "company": "코딧(CODITCorp.)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-373538",
@@ -4062,16 +4294,16 @@
     "company": "토스씨엑스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "TA",
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-371218",
@@ -4082,15 +4314,15 @@
     "company": "아마존(Amazon)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-370747",
@@ -4101,34 +4333,15 @@
     "company": "기어세컨드",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-370308",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/370308",
-    "title": "HR (People Growth Partner)",
-    "company": "블루개러지(Blue Garage)",
-    "location": "서울",
-    "deadline": null,
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-369342",
@@ -4139,15 +4352,15 @@
     "company": "라라스윗",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 5,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-368634",
@@ -4158,16 +4371,16 @@
     "company": "콜로세움코퍼레이션",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "TA",
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-368469",
@@ -4178,15 +4391,15 @@
     "company": "스캐터랩(제타)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-366268",
@@ -4197,15 +4410,15 @@
     "company": "엘박스",
     "location": "서울",
     "deadline": null,
+    "exp_min": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-364530",
@@ -4216,15 +4429,15 @@
     "company": "더파운더즈",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 15,
     "role": [
       "BP"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-363143",
@@ -4235,15 +4448,15 @@
     "company": "엘커브",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
+    "exp_max": 5,
     "role": [
       "HRD"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-360582",
@@ -4254,13 +4467,14 @@
     "company": "두들린",
     "location": "서울",
     "deadline": null,
+    "exp_min": 1,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-355946",
@@ -4271,15 +4485,15 @@
     "company": "엔닷라이트",
     "location": "경기",
     "deadline": null,
+    "exp_min": 5,
     "role": [
       "OD"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-353344",
@@ -4290,15 +4504,15 @@
     "company": "니어스랩",
     "location": "서울",
     "deadline": null,
+    "exp_min": 15,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-346136",
@@ -4309,15 +4523,15 @@
     "company": "페이스메이커 코퍼레이션",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 7,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": 3,
-    "exp_max": 7,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-340245",
@@ -4328,15 +4542,15 @@
     "company": "기어세컨드",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-340188",
@@ -4347,15 +4561,15 @@
     "company": "기어세컨드",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 8,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-333071",
@@ -4366,15 +4580,15 @@
     "company": "크리마 (크리마팩토리, 크리마랩)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 8,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-320762",
@@ -4385,13 +4599,14 @@
     "company": "대현에스씨엠",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
     "role": [
       "HRM"
     ],
     "hr_confidence": "review",
     "grade": "member",
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-317654",
@@ -4402,15 +4617,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 10,
     "role": [
       "CB"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-298034",
@@ -4421,15 +4636,15 @@
     "company": "뱅크샐러드",
     "location": "서울",
     "deadline": null,
+    "exp_min": 6,
+    "exp_max": 10,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-296329",
@@ -4440,15 +4655,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 8,
+    "exp_max": 15,
     "role": [
       "CB"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb",
+    "company_type": null,
     "also_on": []
   },
   {
@@ -4460,15 +4675,15 @@
     "company": "채널코퍼레이션",
     "location": "서울",
     "deadline": null,
+    "exp_min": 5,
+    "exp_max": 11,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-271002",
@@ -4479,15 +4694,15 @@
     "company": "페이타랩(패스오더)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 11,
+    "exp_max": 20,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb",
+    "company_type": null,
     "also_on": []
   },
   {
@@ -4499,15 +4714,15 @@
     "company": "화이트큐브",
     "location": "서울",
     "deadline": null,
+    "exp_min": 0,
+    "exp_max": 1,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-110543",
@@ -4518,15 +4733,15 @@
     "company": "보이저엑스(VoyagerX)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 15,
     "role": [
       "HRM"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   },
   {
     "id": "wanted-81752",
@@ -4537,14 +4752,14 @@
     "company": "보이저엑스(VoyagerX)",
     "location": "서울",
     "deadline": null,
+    "exp_min": 3,
+    "exp_max": 30,
     "role": [
       "TA"
     ],
     "hr_confidence": "high",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-12T14:17:00+09:00",
-    "company_type": "smb"
+    "company_type": null
   }
 ]
