@@ -1,5 +1,6 @@
 const ROLES = { TA: "채용", HRM: "인사운영", HRD: "교육", BP: "HRBP", OD: "조직문화", PAY: "급여", CB: "평가보상", ER: "노무", HRC: "HR 컨설팅" };
 const GRADES = { member: "실무자", mid: "준리더", lead: "리더" };
+const TYPES = { enterprise: "대기업", consulting: "컨설팅과 외국계", smb: "스타트업과 중소" };
 const DAY = 86400000;
 const KST = 9 * 3600000;
 const WEEKDAYS = "일월화수목금토";
@@ -89,6 +90,7 @@ function visibleJobs() {
 function matches(job) {
   if (state.roles.size && !(job.role || []).some((role) => state.roles.has(role))) return false;
   if (state.grade !== "all" && job.grade !== state.grade) return false;
+  if (state.type !== "all" && job.company_type !== state.type) return false;
   if (state.group !== "all" && job.company_group !== state.group) return false;
   if (state.review && job.hr_confidence !== "review") return false;
   if (state.query && !hasWords(searchText(job), state.query)) return false;
@@ -112,13 +114,16 @@ function searchText(job) {
     .filter(Boolean).join(" ").toLowerCase();
 }
 
-const conditionCount = () => [state.grade !== "all", state.exp, state.group !== "all", state.review, state.sort !== "latest"].filter(Boolean).length;
-const isFiltered = () => state.roles.size > 0 || state.query || state.grade !== "all" || state.exp || state.group !== "all" || state.review;
+const conditionCount = () => [state.grade !== "all", state.exp, state.type !== "all", state.group !== "all", state.review, state.sort !== "latest"].filter(Boolean).length;
+const isFiltered = () => state.roles.size > 0 || state.query || state.grade !== "all" || state.exp || state.type !== "all" || state.group !== "all" || state.review;
 
 // 값을 아는 공고가 다섯에 하나도 안 되는 조건은 걸러지지 않으므로 감춘다
 function setUpConditions() {
   const known = state.jobs.filter(knowsExp).length;
   $("expBox").hidden = known * 5 < state.jobs.length;
+  const types = Object.keys(TYPES).map((type) => [type, state.jobs.filter((job) => job.company_type === type).length]).filter(([, n]) => n);
+  $("typeBox").hidden = !types.length;
+  $("type").innerHTML = `<option value="all">전체</option>${types.map(([type, n]) => `<option value="${type}">${TYPES[type]} (${n}건)</option>`).join("")}`;
   const groups = [...new Set(state.jobs.map((job) => job.company_group).filter(Boolean))].sort((a, b) => a.localeCompare(b, "ko"));
   $("groupBox").hidden = groups.length < 2;
   $("group").innerHTML = `<option value="all">전체</option>${groups.map((group) => `<option>${escapeHtml(group)}</option>`).join("")}`;
@@ -142,6 +147,7 @@ function readAddress() {
   state.roles = new Set((params.get("role") || "").split(",").filter((role) => Object.hasOwn(ROLES, role)));
   state.grade = Object.hasOwn(GRADES, params.get("grade")) ? params.get("grade") : "all";
   state.exp = $("expBox").hidden ? "" : choice("exp", params.get("exp"), "");
+  state.type = $("typeBox").hidden ? "all" : choice("type", params.get("type"), "all");
   state.group = $("groupBox").hidden ? "all" : choice("group", params.get("group"), "all");
   state.sort = ["deadline", "company"].includes(params.get("sort")) ? params.get("sort") : "latest";
   state.query = params.get("q") || "";
@@ -155,6 +161,7 @@ function writeAddress(push = false) {
   if (state.roles.size) params.set("role", [...state.roles].join(","));
   if (state.grade !== "all") params.set("grade", state.grade);
   if (state.exp) params.set("exp", state.exp);
+  if (state.type !== "all") params.set("type", state.type);
   if (state.group !== "all") params.set("group", state.group);
   if (state.sort !== "latest") params.set("sort", state.sort);
   if (state.query) params.set("q", state.query);
@@ -191,6 +198,7 @@ function renderControls() {
   document.querySelector(`[name="grade"][value="${state.grade}"]`).checked = true;
   $("exp").value = state.exp;
   $("expHint").hidden = !state.exp;
+  $("type").value = state.type;
   $("group").value = state.group;
   $("sort").value = state.sort;
   $("review").checked = state.review;
@@ -486,6 +494,7 @@ function dueText(deadline) {
 function expText(job) {
   const { exp_min: min, exp_max: max } = job;
   if (!knowsExp(job)) return "";
+  if (min === 0) return max ? `신입부터 경력 ${max}년` : max === 0 ? "신입" : "신입 이상";
   if (Number.isFinite(min) && Number.isFinite(max) && min !== max) return `경력 ${min}년에서 ${max}년`;
   return Number.isFinite(min) ? `경력 ${min}년 이상` : `경력 ${max}년 이하`;
 }
@@ -510,7 +519,7 @@ function filter(change) {
 }
 
 function clearAll() {
-  filter({ roles: new Set(), grade: "all", exp: "", group: "all", sort: "latest", query: "", review: false });
+  filter({ roles: new Set(), grade: "all", exp: "", type: "all", group: "all", sort: "latest", query: "", review: false });
 }
 
 document.addEventListener("click", (event) => {
