@@ -254,9 +254,9 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
     "exp_min": null,
     "exp_max": null,
@@ -272,12 +272,10 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "lead",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-24T20:00:29+09:00",
     "company_type": "smb"
   },
@@ -290,12 +288,10 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-23T00:22:49+09:00",
     "company_type": "smb"
   },
@@ -476,12 +472,10 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-21T20:17:31+09:00",
     "company_type": "smb"
   },
@@ -494,12 +488,10 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-21T20:17:31+09:00",
     "company_type": "smb"
   },
@@ -512,12 +504,10 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-21T11:53:16+09:00",
     "company_type": "smb"
   },
@@ -663,12 +653,10 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-18T11:56:26+09:00",
     "company_type": "smb"
   },
@@ -850,12 +838,10 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T19:26:06+09:00",
     "company_type": "smb"
   },
@@ -868,12 +854,10 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-12-16T02:17:00+09:00",
     "company_type": "smb"
   },
@@ -1745,9 +1729,9 @@
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
     "exp_min": null,
     "exp_max": null,
@@ -3569,12 +3553,10 @@
     "company": "한국표준협회 채용정보",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-10-12T20:23:32+09:00",
     "company_type": "smb"
   },
@@ -3643,12 +3625,10 @@
     "company": "한국표준협회 채용정보",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-31T19:10:19+09:00",
     "company_type": "smb"
   },
@@ -3680,12 +3660,10 @@
     "company": "한국표준협회 채용정보",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-13T14:54:14+09:00",
     "company_type": "smb"
   },
@@ -3698,12 +3676,10 @@
     "company": "한국표준협회 채용정보",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-13T14:54:14+09:00",
     "company_type": "smb"
   },
@@ -3732,30 +3708,10 @@
     "company": "한국표준협회 채용정보",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-08-13T14:54:14+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "ksa-1590047",
-    "source": "ksa",
-    "source_label": "한국표준협회 채용정보",
-    "url": "https://www.ksa.or.kr/bbs/ksa_kr/757/1590047/artclView.do",
-    "title": "2025년 한국표준협회 신규채용 친인척 채용 현황",
-    "company": "한국표준협회 채용정보",
-    "deadline": null,
-    "role": [
-      "TA"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-13T14:54:14+09:00",
     "company_type": "smb"
   },
@@ -3784,12 +3740,10 @@
     "company": "한국표준협회 채용정보",
     "deadline": null,
     "role": [
-      "TA"
+      "HRM"
     ],
-    "hr_confidence": "high",
+    "hr_confidence": "review",
     "grade": "member",
-    "exp_min": null,
-    "exp_max": null,
     "first_seen": "2026-08-13T14:54:14+09:00",
     "company_type": "smb"
   },
