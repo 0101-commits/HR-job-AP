@@ -104,6 +104,9 @@ h2 { text-wrap: balance; }
 .note { padding: 56px 0 40px; max-width: 26em; }
 .note h2 { font-size: 22px; line-height: 1.35; font-weight: 800; letter-spacing: -.02em; }
 .note p { margin: 8px 0 20px; color: var(--ink-2); font-size: 16px; }
+/* 자료가 오기 전에도 직무 줄 자리를 잡아 두어, 공고가 뜰 때 목록이 밀리지 않게 한다 */
+.roles { min-height: 61px; }
+.roles:empty ~ .keys, .sources:empty { display: none; }
 .wait { padding-top: 34px; }
 .wait i { display: block; height: 18px; margin: 0 0 14px; border-radius: 3px; background: var(--press); }
 .wait i:nth-child(even) { width: 62%; margin-bottom: 30px; }
