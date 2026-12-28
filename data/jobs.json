@@ -1,10 +1,10 @@
 [
   {
-    "id": "kvca-3450",
+    "id": "kvca-3463",
     "source": "kvca",
     "source_label": "한국벤처캐피탈협회",
-    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3450",
-    "title": "한국벤처캐피탈협회 2026년도 제8차 직원 채용",
+    "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&keyfield=&key=&page=1&type=R&po_no=3463",
+    "title": "[JB인베스트먼트] 경영지원본부(인턴) 채용 공고",
     "company": "한국벤처캐피탈협회",
     "deadline": null,
     "role": [
@@ -14,7 +14,7 @@
     "grade": "member",
     "exp_min": null,
     "exp_max": null,
-    "first_seen": "2026-12-25T12:38:31+09:00",
+    "first_seen": "2026-12-28T12:37:50+09:00",
     "company_type": "smb"
   },
   {
@@ -404,25 +404,6 @@
     "hr_confidence": "high",
     "grade": "lead",
     "exp_min": 8,
-    "exp_max": null,
-    "first_seen": "2026-12-21T11:52:54+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-404175",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/404175",
-    "title": "[SK keyfoundry] SK키파운드리 보상기획",
-    "company": "에스케이그룹 (SK)",
-    "location": "충북",
-    "deadline": "2026-12-27",
-    "role": [
-      "CB"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
-    "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-12-21T11:52:54+09:00",
     "company_type": "smb"
@@ -1654,25 +1635,6 @@
     ],
     "hr_confidence": "high",
     "grade": "mid",
-    "exp_min": null,
-    "exp_max": null,
-    "first_seen": "2026-11-30T01:34:36+09:00",
-    "company_type": "smb"
-  },
-  {
-    "id": "wanted-400592",
-    "source": "wanted",
-    "source_label": "원티드",
-    "url": "https://www.wanted.co.kr/wd/400592",
-    "title": "인사/총무 담당자",
-    "company": "모비콘텐츠테크",
-    "location": "서울",
-    "deadline": "2026-12-27",
-    "role": [
-      "HRM"
-    ],
-    "hr_confidence": "high",
-    "grade": "member",
     "exp_min": null,
     "exp_max": null,
     "first_seen": "2026-11-30T01:34:36+09:00",
