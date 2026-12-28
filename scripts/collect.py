@@ -7,6 +7,7 @@ import re
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -199,6 +200,18 @@ def apply_coverage_guard(
     return retained, coverage
 
 
+def is_web_url(url: Any) -> bool:
+    return bool(re.match(r"https?://[^\s/]", str(url or "").strip(), re.IGNORECASE))
+
+
+def keep_web_jobs(jobs: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """링크가 http(s) 주소가 아닌 공고만 뺀다 — 한 건 때문에 전체 수집이 멈추지 않게."""
+    kept = [job for job in jobs if not job.get("url") or is_web_url(job["url"])]
+    if len(kept) != len(jobs):
+        print(f"링크 형식이 다른 공고 {len(jobs) - len(kept)}건 제외", file=sys.stderr)
+    return kept
+
+
 def validate_jobs(jobs: list[dict[str, Any]]) -> list[str]:
     errors: list[str] = []
     required = ["id", "source", "url", "title", "company", "role", "first_seen", "hr_confidence"]
@@ -208,6 +221,8 @@ def validate_jobs(jobs: list[dict[str, Any]]) -> list[str]:
                 errors.append(f"jobs[{index}] missing {field}")
         if job.get("hr_confidence") not in {"high", "review"}:
             errors.append(f"jobs[{index}] has invalid hr_confidence")
+        if job.get("url") and not is_web_url(job["url"]):
+            errors.append(f"jobs[{index}] has invalid url")
     return errors
 
 
@@ -382,9 +397,19 @@ def collect_aon(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict[s
     return jobs
 
 
+def error_text(error: Exception, source: dict[str, Any]) -> str:
+    """공개 파일과 로그에 적을 오류 문구 — 접속 키는 가린다."""
+    text = str(error)
+    key = os.environ.get(source.get("secret", "SARAMIN_API_KEY"), "").strip()
+    if key:
+        for value in (key, urllib.parse.quote(key, safe="")):
+            text = text.replace(value, "***")
+    return re.sub(r"(access-key=)[^&\s'\"]+", r"\1***", text)
+
+
 def collect_saramin(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict[str, Any]]:
     """사람인 오픈 API 안전망 — Secrets에 SARAMIN_API_KEY 있을 때만 동작."""
-    api_key = os.environ.get(source.get("secret", "SARAMIN_API_KEY"), "")
+    api_key = os.environ.get(source.get("secret", "SARAMIN_API_KEY"), "").strip()
     if not api_key:
         raise RuntimeError("SARAMIN_API_KEY 미설정 — 안전망 비활성")
 
@@ -656,7 +681,7 @@ def collect_all() -> int:
 
     defaults = registry.get("defaults", {})
     groups = registry.get("company_groups", {})
-    previous_jobs: list[dict[str, Any]] = load_json(jobs_path, [])
+    previous_jobs: list[dict[str, Any]] = keep_web_jobs(load_json(jobs_path, []))
     previous_coverage = {row.get("id"): row for row in load_json(coverage_path, {}).get("sources", [])}
     first_seen_by_id = {job["id"]: job.get("first_seen") for job in previous_jobs if job.get("id")}
     previous_by_source: dict[str, list[dict[str, Any]]] = {}
@@ -706,7 +731,7 @@ def collect_all() -> int:
             continue
 
         try:
-            raw_jobs = collector(source, defaults)
+            raw_jobs = keep_web_jobs(collector(source, defaults))
             classified: list[dict[str, Any]] = []
             for raw in raw_jobs:
                 enriched = classify_job(raw)
@@ -728,7 +753,8 @@ def collect_all() -> int:
             all_jobs.extend(retained)
             print(f"[{source_id}] raw={len(raw_jobs)} hr={len(classified)} -> {coverage['status']}")
         except Exception as error:  # noqa: BLE001 — 소스 하나의 실패가 전체를 죽이면 안 됨
-            failures.append(f"{source_id}: {error}")
+            message = error_text(error, source)
+            failures.append(f"{source_id}: {message}")
             coverage_rows.append(
                 {
                     "id": source_id, "label": label, "status": "fail",
@@ -736,7 +762,7 @@ def collect_all() -> int:
                     "current_count": len(prev_source_jobs),
                     "count_history": prev_cov.get("count_history", []),
                     "suspect_missing": 0, "parse_fail_rate": 0,
-                    "note": f"수집 실패 — 직전값 유지: {str(error)[:80]}",
+                    "note": f"수집 실패 — 직전값 유지: {message[:80]}",
                 }
             )
             all_jobs.extend(prev_source_jobs)

@@ -1,10 +1,23 @@
-﻿import sys
+﻿import contextlib
+import io
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 
-from collect import apply_coverage_guard, classify_job, dedupe_jobs
+import collect
+from collect import apply_coverage_guard, classify_job, dedupe_jobs, validate_jobs
+
+ROOT = Path(__file__).resolve().parents[1]
+BAD_URL = "javascript:void(0)"
 
 
 class ClassifierTests(unittest.TestCase):
@@ -50,6 +63,101 @@ class ClassifierTests(unittest.TestCase):
         self.assertEqual(retained, previous)
         self.assertEqual(coverage["status"], "warn")
         self.assertEqual(coverage["current_count"], 2)
+
+    def test_validate_rejects_non_web_url(self):
+        job = {
+            "id": "a-1", "source": "a", "url": "https://example.com/1", "title": "인사", "company": "가",
+            "role": ["HRM"], "first_seen": "2026-01-01", "hr_confidence": "high",
+        }
+        self.assertEqual(validate_jobs([job]), [])
+        self.assertEqual(validate_jobs([{**job, "url": BAD_URL}]), ["jobs[0] has invalid url"])
+
+
+class CollectTests(unittest.TestCase):
+    """수집 전체를 임시 폴더에서 돌린다(통신 없음)."""
+
+    def run_collect(self, collector, env=None, previous=None):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            source = {"id": "x", "label": "시험", "enabled": True, "collector": "x"}
+            (root / "registry.json").write_text(json.dumps({"sources": [source]}), encoding="utf-8")
+            (root / "jobs.json").write_text(json.dumps(previous or []), encoding="utf-8")
+            log = io.StringIO()
+            with mock.patch.object(collect, "DATA_DIR", root), mock.patch.object(collect, "CONFIG_DIR", root), \
+                    mock.patch.dict(collect.COLLECTORS, {"x": collector}), mock.patch.dict(os.environ, env or {}), \
+                    contextlib.redirect_stdout(log), contextlib.redirect_stderr(log):
+                code = collect.collect_all()
+            jobs = json.loads((root / "jobs.json").read_text(encoding="utf-8"))
+            coverage = root / "coverage.json"
+            return code, jobs, coverage.read_text(encoding="utf-8") if coverage.exists() else "", log.getvalue()
+
+    def test_only_the_job_with_bad_url_is_dropped(self):
+        def row(number, url):
+            return {"id": f"x-{number}", "source": "x", "url": url, "title": f"인사 담당 {number}", "company": "가"}
+
+        rows = [row(1, "https://example.com/1"), row(2, BAD_URL), row(3, "http://example.com/3")]
+        code, jobs, _, _ = self.run_collect(lambda source, defaults: rows)
+        self.assertEqual(code, 0)
+        self.assertEqual([job["id"] for job in jobs], ["x-1", "x-3"])
+
+    def test_stored_job_with_bad_url_is_dropped(self):
+        def stored(number, url):
+            return {
+                "id": f"x-{number}", "source": "x", "url": url, "title": f"인사 담당 {number}", "company": "가",
+                "role": ["HRM"], "first_seen": "2026-01-01", "hr_confidence": "high",
+            }
+
+        def broken(source, defaults):
+            raise ValueError("stopped")
+
+        # 수집에 실패해 직전 공고를 이어 쓸 때도 링크 형식을 본다
+        code, jobs, _, _ = self.run_collect(
+            broken, previous=[stored(1, "https://example.com/1"), stored(2, BAD_URL)]
+        )
+        self.assertEqual(code, 0)
+        self.assertEqual([job["id"] for job in jobs], ["x-1"])
+
+    def test_error_text_hides_key(self):
+        key = "dummy" + "+/" + "k" * 12
+
+        # 키 끝의 줄바꿈까지 들어 있어도 오류 문구 · 로그 · 공개 파일에 키가 없어야 한다
+        for env_key in (key, key + "\n"):
+            def broken(source, defaults):
+                raise ValueError(f"bad '/job-search?access-key={env_key!r}&x=1' {key} dummy%2B%2F{'k' * 12}")
+
+            code, _, coverage, log = self.run_collect(broken, env={"SARAMIN_API_KEY": env_key})
+            self.assertEqual(code, 0)
+            self.assertIn("***", coverage)
+            for text in (coverage, log):
+                self.assertNotIn("k" * 4, text)
+
+    def test_saramin_key_is_stripped(self):
+        seen = []
+        with mock.patch.dict(os.environ, {"SARAMIN_API_KEY": "abc\n"}), \
+                mock.patch.object(collect, "http_get_json", lambda url, defaults: seen.append(url) or {}):
+            collect.collect_saramin({}, {})
+        self.assertIn("access-key=abc&", seen[0])
+
+
+class PageTests(unittest.TestCase):
+    @unittest.skipUnless(shutil.which("node"), "node 없음")
+    def test_page_links_only_open_web_urls(self):
+        script = (ROOT / "assets" / "app.js").read_text(encoding="utf-8")
+        self.assertNotRegex(script, r"escapeHtml\(job\.url\)|window\.open\(job\.url")
+        function = re.search(r"function safeUrl\(.*?\n}\n", script, re.S).group(0)
+        values = ["https://example.com/a?b=1", "http://example.com/", BAD_URL, " JavaScript:void(0)", "data:text/html,x", "", None]
+        out = subprocess.run(
+            ["node", "-e", f"{function}console.log(JSON.stringify({json.dumps(values)}.map(safeUrl)))"],
+            capture_output=True, text=True, check=True,
+        ).stdout
+        self.assertEqual(json.loads(out), ["https://example.com/a?b=1", "http://example.com/", "#", "#", "#", "#", "#"])
+
+    def test_page_allows_only_own_scripts(self):
+        page = (ROOT / "index.html").read_text(encoding="utf-8")
+        policy = re.search(r'http-equiv="Content-Security-Policy" content="([^"]+)"', page).group(1)
+        self.assertIn("script-src 'self';", policy)
+        self.assertIn("object-src 'none'", policy)
+        self.assertNotRegex(page, r"<script(?![^>]*\bsrc=)|\son[a-z]+=|https?://")
 
 
 if __name__ == "__main__":

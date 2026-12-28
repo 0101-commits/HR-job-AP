@@ -329,7 +329,7 @@ function jobTemplate(job, index) {
       <div class="job-main">
         <div class="job-title-line">
           ${isPersonalNew(job) ? '<span class="new-badge">NEW</span>' : ""}
-          <a class="job-title" href="${escapeHtml(job.url)}" target="_blank" rel="noopener noreferrer" data-id="${escapeHtml(job.id)}">${escapeHtml(job.title)}</a>
+          <a class="job-title" href="${escapeHtml(safeUrl(job.url))}" target="_blank" rel="noopener noreferrer" data-id="${escapeHtml(job.id)}">${escapeHtml(job.title)}</a>
         </div>
         <div class="job-meta-line">
           <span class="company">${escapeHtml(job.company)}</span>
@@ -346,7 +346,7 @@ function jobTemplate(job, index) {
       <div class="job-side">
         <div class="job-actions">
           <button class="job-action bookmark-button" type="button" data-id="${escapeHtml(job.id)}" aria-label="북마크">${isSaved ? "★" : "☆"}</button>
-          <a class="job-action open-button" href="${escapeHtml(job.url)}" target="_blank" rel="noopener noreferrer" data-id="${escapeHtml(job.id)}">원문 ↗</a>
+          <a class="job-action open-button" href="${escapeHtml(safeUrl(job.url))}" target="_blank" rel="noopener noreferrer" data-id="${escapeHtml(job.id)}">원문 ↗</a>
         </div>
         <span class="deadline ${deadline.hot ? "is-hot" : ""}">${escapeHtml(deadline.text)}</span>
         <span class="source-label-text">${escapeHtml(job.source_label || job.source || "")}</span>
@@ -420,7 +420,8 @@ function openJob(id) {
   if (!job) return;
   state.readJobs.add(id);
   localStorage.setItem("hrRadarReadJobs", JSON.stringify([...state.readJobs]));
-  window.open(job.url, "_blank", "noopener,noreferrer");
+  const url = safeUrl(job.url);
+  if (url !== "#") window.open(url, "_blank", "noopener,noreferrer");
   render();
 }
 
@@ -553,6 +554,16 @@ function dateValue(value) {
   if (!value) return 8640000000000000;
   const date = new Date(value);
   return Number.isNaN(date.getTime()) ? 8640000000000000 : date.getTime();
+}
+
+// 공고 링크는 http(s) 주소만 연다
+function safeUrl(value) {
+  try {
+    const url = new URL(value);
+    return url.protocol === "https:" || url.protocol === "http:" ? url.href : "#";
+  } catch {
+    return "#";
+  }
 }
 
 function escapeHtml(value) {
