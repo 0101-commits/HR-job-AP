@@ -734,6 +734,9 @@ def collect_all() -> int:
 
         collector = COLLECTORS.get(source.get("collector", ""))
         prev_source_jobs = previous_by_source.get(source_id, [])
+        if not source.get("hr_scope"):
+            # 분류 규칙이 바뀌어 이제 HR 이 아닌 공고는 「직전값 유지」로도 남기지 않는다
+            prev_source_jobs = [job for job in prev_source_jobs if classify_job(job)]
 
         if collector is None:
             coverage_rows.append(
