@@ -55,6 +55,7 @@ async function load() {
     return;
   }
   markVisit();
+  keepSavedInfo();
   setUpConditions();
   readAddress();
   render();
@@ -90,7 +91,7 @@ function matches(job) {
   if (state.grade !== "all" && job.grade !== state.grade) return false;
   if (state.group !== "all" && job.company_group !== state.group) return false;
   if (state.review && job.hr_confidence !== "review") return false;
-  if (state.query && !searchText(job).includes(state.query.toLowerCase())) return false;
+  if (state.query && !hasWords(searchText(job), state.query)) return false;
   return matchesExp(job);
 }
 
@@ -100,6 +101,9 @@ function matchesExp(job) {
   const [from, to] = state.exp.split("-").map(Number);
   return (job.exp_max ?? 99) >= from && (job.exp_min ?? 0) <= (to === 15 ? 99 : to);
 }
+
+// 「인사 담당」은 「인사/총무 담당자」도 찾는다
+const hasWords = (text, query) => query.toLowerCase().split(/\s+/).every((word) => text.includes(word));
 
 const knowsExp = (job) => Number.isFinite(job.exp_min) || Number.isFinite(job.exp_max);
 
@@ -130,13 +134,15 @@ function placeConditions() {
 
 /* 주소에 지금 보는 상태를 남긴다. 되돌아가기와 즐겨찾기가 통한다 */
 
+const choice = (id, value, basic) => ([...$(id).options].some((option) => option.value === value) ? value : basic);
+
 function readAddress() {
   const params = new URLSearchParams(location.hash.slice(1));
   state.view = ["list", "pass", "saved"].includes(params.get("view")) ? params.get("view") : "list";
-  state.roles = new Set((params.get("role") || "").split(",").filter((role) => ROLES[role]));
-  state.grade = GRADES[params.get("grade")] ? params.get("grade") : "all";
-  state.exp = $("expBox").hidden ? "" : params.get("exp") || "";
-  state.group = $("groupBox").hidden ? "all" : params.get("group") || "all";
+  state.roles = new Set((params.get("role") || "").split(",").filter((role) => Object.hasOwn(ROLES, role)));
+  state.grade = Object.hasOwn(GRADES, params.get("grade")) ? params.get("grade") : "all";
+  state.exp = $("expBox").hidden ? "" : choice("exp", params.get("exp"), "");
+  state.group = $("groupBox").hidden ? "all" : choice("group", params.get("group"), "all");
   state.sort = ["deadline", "company"].includes(params.get("sort")) ? params.get("sort") : "latest";
   state.query = params.get("q") || "";
   state.review = params.has("review");
@@ -181,7 +187,7 @@ function render() {
 }
 
 function renderControls() {
-  if ($("q").value !== state.query) $("q").value = state.query;
+  if ($("q").value.trim() !== state.query) $("q").value = state.query;
   document.querySelector(`[name="grade"][value="${state.grade}"]`).checked = true;
   $("exp").value = state.exp;
   $("expHint").hidden = !state.exp;
@@ -198,7 +204,7 @@ function renderControls() {
 
 function renderRoles() {
   const count = (role) => state.jobs.filter((job) => (job.role || []).includes(role)).length;
-  const roles = Object.keys(ROLES).map((role) => [role, count(role)]).filter(([, n]) => n).sort((a, b) => b[1] - a[1]);
+  const roles = Object.keys(ROLES).map((role) => [role, count(role)]).filter(([role, n]) => n || state.roles.has(role)).sort((a, b) => b[1] - a[1]);
   const item = (role, name, n, on) => `<li><button type="button" data-role="${role}" aria-pressed="${on}">${name} <span>${n}</span></button></li>`;
   const focused = document.activeElement?.dataset?.role;
   $("roles").innerHTML = item("", "전체", state.jobs.length, !state.roles.size) + roles.map(([role, n]) => item(role, ROLES[role], n, state.roles.has(role))).join("");
@@ -303,6 +309,15 @@ const note = (title, text, act, label) => `<div class="note"><h2>${title}</h2><p
 
 /* 저장한 공고 */
 
+const infoOf = ({ title, company, url, role, location, deadline, first_seen }) => ({ title, company, url, role, location, deadline, first_seen });
+
+// 저장한 공고의 이름을 볼 때마다 적어 두어야, 자료에서 빠진 뒤에도 무엇이 내려갔는지 보인다
+function keepSavedInfo() {
+  const saved = state.jobs.filter((job) => state.saved.has(job.id));
+  for (const job of saved) state.savedInfo[job.id] = infoOf(job);
+  if (saved.length) write("hrRadarSavedInfo", state.savedInfo);
+}
+
 function savedJobs() {
   const byId = new Map(state.jobs.map((job) => [job.id, job]));
   return [...state.saved]
@@ -327,7 +342,7 @@ function toggleSave(id) {
   const adding = !state.saved.has(id);
   if (adding) {
     state.saved.add(id);
-    if (job) state.savedInfo[id] = { title: job.title, company: job.company, url: job.url, role: job.role, location: job.location, deadline: job.deadline, first_seen: job.first_seen };
+    if (job) state.savedInfo[id] = infoOf(job);
   } else {
     state.saved.delete(id);
     delete state.savedInfo[id];
@@ -339,7 +354,12 @@ function toggleSave(id) {
     item.classList.toggle("just-saved", adding);
     item.querySelector("[data-save]").setAttribute("aria-pressed", adding);
   });
+  const box = document.activeElement?.closest("#kept, #viewSaved");
+  const at = box ? [...box.querySelectorAll("[data-save]")].indexOf(document.activeElement) : -1;
   renderSaved();
+  if (at < 0) return;
+  const left = box.querySelectorAll("[data-save]");
+  (left[Math.min(at, left.length - 1)] || $("main")).focus({ preventScroll: true });
 }
 
 function markOpened(id) {
@@ -380,14 +400,14 @@ function renderPass() {
   $("viewPass").innerHTML = `<div class="pass">
     <div class="pass-n"><span>최근 7일 <b>${ids.length}건</b> 가운데 ${at + 1}번째</span>${at ? '<button type="button" class="back" data-act="back">이전 공고</button>' : ""}<button type="button" class="back" data-act="list">목록</button></div>
     <progress max="${ids.length}" value="${at + 1}" aria-label="훑어본 만큼"></progress>
-    <div class="pass-b" aria-live="polite"><h2>${escapeHtml(job.title)}</h2>
+    <div class="pass-b"><h2>${escapeHtml(job.title)}</h2>
     <dl class="facts">${facts.map(([name, value]) => `<div><dt>${name}</dt><dd>${escapeHtml(value)}</dd></div>`).join("")}</dl>
     ${job.description ? `<p class="pass-d">${escapeHtml(job.description.trim())}</p>` : ""}</div>
     <div class="pass-a"><a class="btn plain" data-pass-open href="${escapeHtml(safeUrl(job.url))}" target="_blank" rel="noopener noreferrer">원문 보기</a>
     <button class="btn solid" type="button" data-act="skip">넘기기</button><button class="btn mark" type="button" data-act="keep">${state.saved.has(job.id) ? "저장됨" : "저장하기"}</button></div></div>`;
 }
 
-function stepPass(act) {
+function stepPass(act, byKey = false) {
   const id = state.pass.ids[state.pass.at];
   if (act === "back") {
     state.pass.at = Math.max(0, state.pass.at - 1);
@@ -399,7 +419,9 @@ function stepPass(act) {
   }
   renderControls();
   renderPass();
-  ($("viewPass").querySelector(`[data-act="${act}"]`) || $("viewPass").querySelector("button"))?.focus({ preventScroll: true });
+  const next = byKey ? "[data-pass-open]" : `[data-act="${act}"]`;
+  ($("viewPass").querySelector(next) || $("viewPass").querySelector("button"))?.focus({ preventScroll: true });
+  $("say").textContent = $("viewPass").querySelector("h2")?.textContent || "";
 }
 
 /* 가져오는 곳 */
@@ -408,10 +430,13 @@ function renderSources() {
   const active = state.sources.filter((source) => source.status !== "info");
   const failed = active.filter((source) => source.status === "fail");
   const name = (source) => String(source.label || source.id).replace(/\s*(안전망|\(.*\))$/, "");
-  const summary = failed.length ? `공고를 가져오는 곳 ${active.length}곳 가운데 ${failed.length}곳을 지금 못 가져옵니다` : `공고를 가져오는 곳 ${active.length}곳이 모두 잘 됩니다`;
+  const kept = active.filter((source) => source.status === "warn");
+  const all = `공고를 가져오는 곳 ${active.length}곳`;
+  const summary = failed.length ? `${all} 가운데 ${failed.length}곳을 지금 못 가져옵니다`
+    : kept.length ? `${all} 가운데 ${kept.length}곳은 지난 공고를 보여 줍니다` : `${all}이 모두 잘 됩니다`;
   const line = (source) => {
     if (source.status === "fail") return source.last_ok ? `${dateText(time(source.last_ok))}부터 못 가져옴` : "못 가져옴";
-    return source.status === "warn" ? `${source.current_count ?? 0}건, 평소보다 적음` : `${source.current_count ?? 0}건`;
+    return source.status === "warn" ? `${source.current_count ?? 0}건, 이번에 절반도 못 찾아 지난 공고를 남겨 둠` : `${source.current_count ?? 0}건`;
   };
   const open = $("sources").querySelector("details")?.open;
   $("sources").innerHTML = active.length ? `<details${open ? " open" : ""}><summary>${summary}</summary><ul>${active.map((source) => `<li><b>${escapeHtml(name(source))}</b><span>${escapeHtml(line(source))}</span></li>`).join("")}</ul><p>못 가져오는 곳의 공고는 마지막으로 가져온 것을 그대로 보입니다.</p></details>` : "";
@@ -518,6 +543,7 @@ $("cond").addEventListener("change", (event) => {
   if (name === "grade") filter({ grade: value });
   else filter({ [id]: id === "review" ? checked : value });
 });
+document.querySelector(".skip").addEventListener("click", (event) => { event.preventDefault(); $("main").focus(); });
 $("condClear").addEventListener("click", clearAll);
 $("condOpen").addEventListener("click", () => $("condSheet").showModal());
 for (const id of ["condClose", "condDone"]) $(id).addEventListener("click", () => $("condSheet").close());
@@ -529,7 +555,7 @@ document.addEventListener("keydown", (event) => {
   if (event.ctrlKey || event.metaKey || event.altKey || /^(INPUT|SELECT)$/.test(event.target.tagName) || $("condSheet").open) return;
   if (state.view === "pass") {
     const act = { j: "skip", k: "back", b: "keep" }[event.key];
-    if (act) stepPass(act);
+    if (act) stepPass(act, true);
     return;
   }
   const links = [...document.querySelectorAll("main a.row-a")];
