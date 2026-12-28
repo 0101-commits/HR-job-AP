@@ -88,10 +88,25 @@ def normalize_key(value: str) -> str:
     return normalized
 
 
+# 협회 게시판 제목의 끝말 「○○ 채용 공고」는 직무가 아니라 공고라는 뜻이다. 그대로 두면 투자심사 인턴까지 채용 담당(TA)이 된다.
+BOARD_SOURCES = {"kofia", "kvca", "ksa", "khidi"}
+BOARD_POSTING_WORDS = re.compile(r"(공개|신규)?채용\s*(재?공고|안내)?(?=\s*($|[(\[]))")
+BOARD_NOT_JOB = re.compile(r"채용\s*(현황|결과)|합격자")
+# 인공지능 모델의 학습 단계 이름 — 교육(HRD)이 아니다
+MODEL_TRAINING = re.compile(r"\b(pre|post|mid)-training\b")
+
+
+def is_posting(job: dict[str, Any]) -> bool:
+    return job.get("source") not in BOARD_SOURCES or not BOARD_NOT_JOB.search(job.get("title") or "")
+
+
 def classify_job(job: dict[str, Any]) -> dict[str, Any] | None:
     # 직무 판정은 제목·카테고리·부서만 사용 — 본문은 상용구 오탐원
     # (예: "Model Training팀"→HRD, "as an organization"→OD).
     title_text = compact_text(job.get("title"), job.get("category"), job.get("department"))
+    title_text = MODEL_TRAINING.sub(" ", title_text)
+    if job.get("source") in BOARD_SOURCES:
+        title_text = BOARD_POSTING_WORDS.sub(" ", title_text)
     roles = [role for role, keywords in ROLE_RULES.items() if any(keyword_match(title_text, keyword.lower()) for keyword in keywords)]
     strong = any(keyword_match(title_text, signal) for signal in STRONG_HR_SIGNALS)
     weak = any(keyword_match(title_text, signal) for signal in WEAK_HR_SIGNALS)
@@ -736,7 +751,7 @@ def collect_all() -> int:
         try:
             raw_jobs = keep_web_jobs(collector(source, defaults))
             classified: list[dict[str, Any]] = []
-            for raw in raw_jobs:
+            for raw in filter(is_posting, raw_jobs):
                 enriched = classify_job(raw)
                 if enriched is None:
                     if not source.get("hr_scope"):
@@ -824,11 +839,31 @@ def run(check_only: bool) -> int:
     return 0
 
 
+def check_stale(now: datetime | None = None) -> int:
+    """registry 의 stale_hours 를 넘겨 못 받은 소스가 있으면 1. 자료를 저장한 뒤에 불러, 실행이 실패로 남고 메일이 온다."""
+    now = now or datetime.now(KST)
+    coverage = {row.get("id"): row for row in load_json(DATA_DIR / "coverage.json", {}).get("sources", [])}
+    stale = []
+    for source in load_json(CONFIG_DIR / "registry.json", {}).get("sources", []):
+        hours = source.get("stale_hours")
+        if not source.get("enabled") or not hours:
+            continue
+        last_ok = (coverage.get(source["id"]) or {}).get("last_ok")
+        if not last_ok or (now - datetime.fromisoformat(last_ok)).total_seconds() > hours * 3600:
+            stale.append(f"{source.get('label', source['id'])}: 마지막 수집 {last_ok or '없음'}")
+    for line in stale:
+        print(f"::error::오래된 목록을 보여 주고 있습니다. {line}")
+    return 1 if stale else 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="HR job radar — collect and validate data")
     parser.add_argument("--check", action="store_true", help="validate without writing")
     parser.add_argument("--collect", action="store_true", help="run real collectors against live sources")
+    parser.add_argument("--stale", action="store_true", help="fail when a key source has not been collected for too long")
     args = parser.parse_args()
+    if args.stale:
+        return check_stale()
     if args.collect:
         return collect_all()
     return run(check_only=args.check)

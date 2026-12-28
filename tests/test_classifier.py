@@ -48,6 +48,22 @@ class ClassifierTests(unittest.TestCase):
         }
         self.assertIsNone(classify_job(job))
 
+    def test_board_boilerplate_is_not_recruiter_role(self):
+        for title in ("심사역(신입) 채용", "투자팀 채용공고", "관리팀 채용 공고(재공고)", "정규직원 공개채용"):
+            self.assertIsNone(collect.classify_job({"source": "kvca", "title": title}), title)
+        self.assertEqual(collect.classify_job({"source": "kvca", "title": "채용담당자 채용 공고"})["role"], ["TA"])
+        self.assertEqual(collect.classify_job({"source": "wanted", "title": "HR 채용"})["role"], ["TA"])
+        self.assertFalse(collect.is_posting({"source": "ksa", "title": "신규채용 친인척 채용 현황"}))
+        self.assertIsNone(collect.classify_job({"source": "kakao", "title": "LLM Research Engineer (Post-training)"}))
+
+    def test_stale_source_fails_the_run(self):
+        registry = {"sources": [{"id": "wanted", "enabled": True, "stale_hours": 24}, {"id": "kofia", "enabled": True}]}
+        coverage = {"sources": [{"id": "wanted", "last_ok": "2026-12-28T00:00:00+09:00"}, {"id": "kofia"}]}
+        with mock.patch.object(collect, "load_json", side_effect=lambda p, d: registry if p.name == "registry.json" else coverage):
+            at = collect.datetime.fromisoformat
+            self.assertEqual(collect.check_stale(at("2026-12-28T23:00:00+09:00")), 0)
+            self.assertEqual(collect.check_stale(at("2026-12-29T01:00:00+09:00")), 1)
+
     def test_dedupe_merges_parallel_sources(self):
         jobs = [
             {"title": "HRBP 담당", "company": "LG전자", "deadline": "2026-08-30", "source": "lg"},
