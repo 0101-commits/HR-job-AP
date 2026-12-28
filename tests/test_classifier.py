@@ -48,6 +48,22 @@ class ClassifierTests(unittest.TestCase):
         }
         self.assertIsNone(classify_job(job))
 
+    def test_board_boilerplate_is_not_recruiter_role(self):
+        for title in ("심사역(신입) 채용", "투자팀 채용공고", "관리팀 채용 공고(재공고)", "정규직원 공개채용"):
+            self.assertIsNone(collect.classify_job({"source": "kvca", "title": title}), title)
+        self.assertEqual(collect.classify_job({"source": "kvca", "title": "채용담당자 채용 공고"})["role"], ["TA"])
+        self.assertEqual(collect.classify_job({"source": "wanted", "title": "HR 채용"})["role"], ["TA"])
+        self.assertFalse(collect.is_posting({"source": "ksa", "title": "신규채용 친인척 채용 현황"}))
+        self.assertIsNone(collect.classify_job({"source": "kakao", "title": "LLM Research Engineer (Post-training)"}))
+
+    def test_stale_source_fails_the_run(self):
+        registry = {"sources": [{"id": "wanted", "enabled": True, "stale_hours": 24}, {"id": "kofia", "enabled": True}]}
+        coverage = {"sources": [{"id": "wanted", "last_ok": "2026-12-28T00:00:00+09:00"}, {"id": "kofia"}]}
+        with mock.patch.object(collect, "load_json", side_effect=lambda p, d: registry if p.name == "registry.json" else coverage):
+            at = collect.datetime.fromisoformat
+            self.assertEqual(collect.check_stale(at("2026-12-28T23:00:00+09:00")), 0)
+            self.assertEqual(collect.check_stale(at("2026-12-29T01:00:00+09:00")), 1)
+
     def test_dedupe_merges_parallel_sources(self):
         jobs = [
             {"title": "HRBP 담당", "company": "LG전자", "deadline": "2026-08-30", "source": "lg"},
@@ -56,6 +72,39 @@ class ClassifierTests(unittest.TestCase):
         merged = dedupe_jobs(jobs)
         self.assertEqual(len(merged), 1)
         self.assertEqual(merged[0]["also_on"], ["wanted"])
+
+    def test_kofia_posted_date_is_not_deadline(self):
+        row = (
+            '<tr><td class="first num">1</td><td>유안타증권</td>'
+            '<td><a href="./view.do?seq=7&srchFr=">{title}</a></td><td class="num">2026-12-28</td></tr>'
+        )
+        html = row.format(title="신탁솔루션팀 채용(~1/12)") + row.format(title="채용 공고")
+        with mock.patch.object(collect, "http_get", return_value=html.encode("utf-8")):
+            jobs = collect.collect_kofia({"id": "kofia"}, {})
+        self.assertEqual([job["deadline"] for job in jobs], ["2027-01-12", None])
+        self.assertEqual(jobs[0]["company"], "유안타증권")
+
+    def test_deadline_from_title(self):
+        self.assertEqual(collect.deadline_from_title("채용(~12/30)", "2026-12-28"), "2026-12-30")
+        self.assertEqual(collect.deadline_from_title("채용(~1/10 : 기간연장)", "2026-12-28"), "2027-01-10")
+        self.assertIsNone(collect.deadline_from_title("채용(~13/40)", "2026-12-28"))
+        self.assertIsNone(collect.deadline_from_title("채용 공고", "2026-12-28"))
+
+    def test_timeout_is_retried_once(self):
+        answer = mock.MagicMock()
+        answer.__enter__.return_value.read.return_value = b"ok"
+        with mock.patch.object(collect.time, "sleep"), mock.patch.object(
+            collect.urllib.request, "urlopen", side_effect=[TimeoutError("timed out"), answer]
+        ) as opened:
+            self.assertEqual(collect.http_get("https://example.com", {}), b"ok")
+        self.assertEqual(opened.call_count, 2)
+
+    def test_http_error_is_not_retried(self):
+        error = collect.urllib.error.HTTPError("https://example.com", 404, "x", {}, None)
+        with mock.patch.object(collect.urllib.request, "urlopen", side_effect=error) as opened:
+            with self.assertRaises(collect.urllib.error.HTTPError):
+                collect.http_get("https://example.com", {})
+        self.assertEqual(opened.call_count, 1)
 
     def test_coverage_guard_retains_previous_on_zero(self):
         previous = [{"id": "a"}, {"id": "b"}]

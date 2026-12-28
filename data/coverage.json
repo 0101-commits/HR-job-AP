@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:04:23+09:00",
+  "updated_at": "2026-12-28T18:43:33+09:00",
   "sources": [
     {
       "id": "jobflex",
@@ -70,7 +70,7 @@
     {
       "id": "jibe",
       "label": "Aon (Jibe JSON)",
-      "status": "fail",
+      "status": "info",
       "last_ok": "2026-12-17T19:38:56+09:00",
       "current_count": 0,
       "count_history": [
@@ -87,7 +87,7 @@
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
-      "note": "수집 실패 — 직전값 유지: Expecting value: line 1 column 1 (char 0)"
+      "note": "jobs.aon.com 이 JSON 대신 일반 화면을 돌려줌(2026-12 확인), 새 주소 재조사 필요"
     },
     {
       "id": "sk",
@@ -147,8 +147,8 @@
     {
       "id": "kakao",
       "label": "Kakao Careers",
-      "status": "fail",
-      "last_ok": "2026-12-28T12:37:27+09:00",
+      "status": "warn",
+      "last_ok": "2026-12-28T18:14:14+09:00",
       "current_count": 3,
       "count_history": [
         3,
@@ -164,7 +164,7 @@
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
-      "note": "수집 실패 — 직전값 유지: <urlopen error timed out>"
+      "note": "0건 감지로 직전값 유지"
     },
     {
       "id": "saramin",
@@ -180,9 +180,9 @@
     {
       "id": "wanted",
       "label": "원티드 안전망",
-      "status": "ok",
+      "status": "fail",
       "last_ok": "2026-12-28T15:03:57+09:00",
-      "current_count": 224,
+      "current_count": 220,
       "count_history": [
         268,
         257,
@@ -197,7 +197,7 @@
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
-      "note": "갱신 성공"
+      "note": "수집 실패 — 직전값 유지: HTTP Error 403: Forbidden"
     },
     {
       "id": "kofia",
@@ -225,7 +225,7 @@
       "id": "kvca",
       "label": "한국벤처캐피탈협회",
       "status": "ok",
-      "last_ok": "2026-12-28T15:04:18+09:00",
+      "last_ok": "2026-12-28T18:43:28+09:00",
       "current_count": 10,
       "count_history": [
         10,
@@ -247,8 +247,8 @@
       "id": "ksa",
       "label": "한국표준협회 채용정보",
       "status": "ok",
-      "last_ok": "2026-12-28T15:04:21+09:00",
-      "current_count": 10,
+      "last_ok": "2026-12-28T18:43:31+09:00",
+      "current_count": 9,
       "count_history": [
         10,
         10,
@@ -259,7 +259,7 @@
         10,
         10,
         10,
-        10
+        9
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
@@ -269,7 +269,7 @@
       "id": "khidi",
       "label": "한국보건산업진흥원 채용공고",
       "status": "ok",
-      "last_ok": "2026-12-28T15:04:23+09:00",
+      "last_ok": "2026-12-28T18:43:33+09:00",
       "current_count": 10,
       "count_history": [
         10,

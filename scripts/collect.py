@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import os
 import re
@@ -87,10 +88,25 @@ def normalize_key(value: str) -> str:
     return normalized
 
 
+# 협회 게시판 제목의 끝말 「○○ 채용 공고」는 직무가 아니라 공고라는 뜻이다. 그대로 두면 투자심사 인턴까지 채용 담당(TA)이 된다.
+BOARD_SOURCES = {"kofia", "kvca", "ksa", "khidi"}
+BOARD_POSTING_WORDS = re.compile(r"(공개|신규)?채용\s*(재?공고|안내)?(?=\s*($|[(\[]))")
+BOARD_NOT_JOB = re.compile(r"채용\s*(현황|결과)|합격자")
+# 인공지능 모델의 학습 단계 이름 — 교육(HRD)이 아니다
+MODEL_TRAINING = re.compile(r"\b(pre|post|mid)-training\b")
+
+
+def is_posting(job: dict[str, Any]) -> bool:
+    return job.get("source") not in BOARD_SOURCES or not BOARD_NOT_JOB.search(job.get("title") or "")
+
+
 def classify_job(job: dict[str, Any]) -> dict[str, Any] | None:
     # 직무 판정은 제목·카테고리·부서만 사용 — 본문은 상용구 오탐원
     # (예: "Model Training팀"→HRD, "as an organization"→OD).
     title_text = compact_text(job.get("title"), job.get("category"), job.get("department"))
+    title_text = MODEL_TRAINING.sub(" ", title_text)
+    if job.get("source") in BOARD_SOURCES:
+        title_text = BOARD_POSTING_WORDS.sub(" ", title_text)
     roles = [role for role, keywords in ROLE_RULES.items() if any(keyword_match(title_text, keyword.lower()) for keyword in keywords)]
     strong = any(keyword_match(title_text, signal) for signal in STRONG_HR_SIGNALS)
     weak = any(keyword_match(title_text, signal) for signal in WEAK_HR_SIGNALS)
@@ -240,21 +256,38 @@ def refresh_metadata(jobs: list[dict[str, Any]], meta: dict[str, Any]) -> dict[s
 # 수집 레이어 — 실제 채용 사이트/API에서 공고 상세 딥링크를 가져온다
 # ---------------------------------------------------------------------------
 
-def http_get(url: str, defaults: dict[str, Any], accept: str = "application/json") -> bytes:
-    import http.client
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+
+def http_get(
+    url: str,
+    defaults: dict[str, Any],
+    accept: str = "application/json",
+    user_agent: str | None = None,
+) -> bytes:
     request = urllib.request.Request(
         url,
         headers={
-            "User-Agent": defaults.get("user_agent", "HRJobRadar/2.1"),
+            "User-Agent": user_agent or defaults.get("user_agent", "HRJobRadar/2.1"),
             "Accept": accept,
             "Accept-Language": "ko, en;q=0.8",
         },
     )
-    try:
-        with urllib.request.urlopen(request, timeout=defaults.get("timeout_seconds", 20)) as response:
-            return response.read()
-    except http.client.IncompleteRead as e:
-        return e.partial
+    # 깃허브 서버에서 국내 사이트로 가는 길은 가끔 시간 초과가 난다. 답을 못 받은 경우만 한 번 더 묻는다
+    # (서버가 4xx, 5xx 로 답한 것은 다시 묻지 않는다).
+    for attempt in (1, 2):
+        try:
+            with urllib.request.urlopen(request, timeout=defaults.get("timeout_seconds", 20)) as response:
+                return response.read()
+        except http.client.IncompleteRead as error:
+            return error.partial
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == 2:
+                raise
+            time.sleep(defaults.get("retry_delay_seconds", 5))
+    raise AssertionError("unreachable")
 
 
 def http_get_json(url: str, defaults: dict[str, Any]) -> Any:
@@ -453,22 +486,7 @@ def collect_board_list(
 
     parse_row는 tr 태그 본문을 받아 {id, title, deadline} 를 돌려주는 파서.
     """
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-            "Accept": "text/html",
-            "Accept-Language": "ko, en;q=0.8",
-        },
-    )
-    html = b""
-    try:
-        with urllib.request.urlopen(req, timeout=defaults.get("timeout_seconds", 20)) as response:
-            html = response.read()
-    except http.client.IncompleteRead as e:
-        html = e.partial
-
-    text = html.decode("utf-8", errors="ignore")
+    text = http_get(url, defaults, accept="text/html", user_agent=BROWSER_UA).decode("utf-8", errors="ignore")
     jobs: list[dict[str, Any]] = []
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", text, re.DOTALL | re.IGNORECASE):
         parsed = parse_row(row)
@@ -583,27 +601,26 @@ def collect_khidi(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict
     )
 
 
+def deadline_from_title(title: str, posted: str | None) -> str | None:
+    """제목의 「(~1/12)」 꼴 마감일. 연도는 게시일 기준이고, 게시일보다 앞이면 이듬해로 본다."""
+    match = re.search(r"~\s*(\d{1,2})\s*[/.]\s*(\d{1,2})(?!\d)", title)
+    if not match or not posted:
+        return None
+    base = datetime.strptime(posted, "%Y-%m-%d")
+    for year in (base.year, base.year + 1):
+        try:
+            deadline = datetime(year, int(match.group(1)), int(match.group(2)))
+        except ValueError:
+            continue
+        if deadline >= base:
+            return deadline.strftime("%Y-%m-%d")
+    return None
+
+
 def collect_kofia(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict[str, Any]]:
     """금융투자협회(KOFIA) 채용게시판 수집기"""
     url = "https://www.kofia.or.kr/brd/m_96/list.do"
-    import urllib.request
-    import http.client
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-            "Accept": "text/html",
-            "Accept-Language": "ko, en;q=0.8",
-        },
-    )
-    html = b""
-    try:
-        with urllib.request.urlopen(req, timeout=defaults.get("timeout_seconds", 20)) as response:
-            html = response.read()
-    except http.client.IncompleteRead as e:
-        html = e.partial
-
-    text = html.decode("utf-8", errors="ignore")
+    text = http_get(url, defaults, accept="text/html", user_agent=BROWSER_UA).decode("utf-8", errors="ignore")
 
     jobs: list[dict[str, Any]] = []
     for row in re.findall(r'<tr[^>]*>(.*?)</tr>', text, re.DOTALL | re.IGNORECASE):
@@ -623,8 +640,9 @@ def collect_kofia(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict
         if len(tds) >= 2:
             company = re.sub(r'<[^>]+>', '', tds[1]).strip()
 
-        date_match = re.search(r'<td class="num">(\d{4}-\d{2}-\d{2})</td>', row, re.IGNORECASE)
-        date = date_match.group(1) if date_match else None
+        # 목록의 날짜 칸은 게시일이다. 마감일로 쓰면 다음 날 전부 지난 공고로 빠진다.
+        posted_match = re.search(r'<td class="num">(\d{4}-\d{2}-\d{2})</td>', row, re.IGNORECASE)
+        posted = posted_match.group(1) if posted_match else None
 
         if title and seq:
             jobs.append({
@@ -634,7 +652,7 @@ def collect_kofia(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict
                 "url": f"https://www.kofia.or.kr/brd/m_96/view.do?seq={seq}",
                 "title": title,
                 "company": company,
-                "deadline": date,
+                "deadline": deadline_from_title(title, posted),
             })
     return jobs
 
@@ -716,6 +734,9 @@ def collect_all() -> int:
 
         collector = COLLECTORS.get(source.get("collector", ""))
         prev_source_jobs = previous_by_source.get(source_id, [])
+        if not source.get("hr_scope"):
+            # 분류 규칙이 바뀌어 이제 HR 이 아닌 공고는 「직전값 유지」로도 남기지 않는다
+            prev_source_jobs = [job for job in prev_source_jobs if classify_job(job)]
 
         if collector is None:
             coverage_rows.append(
@@ -733,7 +754,7 @@ def collect_all() -> int:
         try:
             raw_jobs = keep_web_jobs(collector(source, defaults))
             classified: list[dict[str, Any]] = []
-            for raw in raw_jobs:
+            for raw in filter(is_posting, raw_jobs):
                 enriched = classify_job(raw)
                 if enriched is None:
                     if not source.get("hr_scope"):
@@ -821,11 +842,31 @@ def run(check_only: bool) -> int:
     return 0
 
 
+def check_stale(now: datetime | None = None) -> int:
+    """registry 의 stale_hours 를 넘겨 못 받은 소스가 있으면 1. 자료를 저장한 뒤에 불러, 실행이 실패로 남고 메일이 온다."""
+    now = now or datetime.now(KST)
+    coverage = {row.get("id"): row for row in load_json(DATA_DIR / "coverage.json", {}).get("sources", [])}
+    stale = []
+    for source in load_json(CONFIG_DIR / "registry.json", {}).get("sources", []):
+        hours = source.get("stale_hours")
+        if not source.get("enabled") or not hours:
+            continue
+        last_ok = (coverage.get(source["id"]) or {}).get("last_ok")
+        if not last_ok or (now - datetime.fromisoformat(last_ok)).total_seconds() > hours * 3600:
+            stale.append(f"{source.get('label', source['id'])}: 마지막 수집 {last_ok or '없음'}")
+    for line in stale:
+        print(f"::error::오래된 목록을 보여 주고 있습니다. {line}")
+    return 1 if stale else 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="HR job radar — collect and validate data")
     parser.add_argument("--check", action="store_true", help="validate without writing")
     parser.add_argument("--collect", action="store_true", help="run real collectors against live sources")
+    parser.add_argument("--stale", action="store_true", help="fail when a key source has not been collected for too long")
     args = parser.parse_args()
+    if args.stale:
+        return check_stale()
     if args.collect:
         return collect_all()
     return run(check_only=args.check)
