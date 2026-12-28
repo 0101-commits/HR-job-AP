@@ -5,8 +5,8 @@
 ## 구성
 
 - `index.html` - GitHub Pages 진입점
-- `assets/styles.css` - astryx 기준의 neutral row UI
-- `assets/app.js` - 목록, 필터, 북마크, 읽음, 커버리지 탭
+- `assets/styles.css` - 날짜별 장부 모양의 화면. 저장한 공고 제목에 형광펜이 그어진다. 밝은 화면만 있다
+- `assets/app.js` - 공고 목록, 훑어보기(한 건씩 넘기기), 저장, 조건, 단축키(j, k, b, Enter). 보는 상태는 주소의 `#` 뒤에 남는다
 - `data/jobs.json` - 공고 데이터
 - `data/coverage.json` - 소스별 커버리지 상태
 - `data/meta.json` - 갱신 메타데이터

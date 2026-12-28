@@ -1,128 +1,106 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="기업 채용 사이트를 원천으로 수집하는 HR 직무 채용공고 레이더">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="HR 직무 채용 공고를 하루 세 번 모아 날짜별로 보여 줍니다">
   <title>HR 채용 레이더</title>
-  <link rel="stylesheet" href="assets/styles.css?v=2.2">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css?v=3.0">
 </head>
 <body>
-  <div class="app-shell">
-    <header class="topbar">
-      <div class="title-block">
-        <p class="eyebrow">HR Job Radar</p>
-        <h1>HR 채용 레이더</h1>
+  <a class="skip" href="#main">공고 목록으로 건너뛰기</a>
+
+  <header class="mast">
+    <div class="mast-in">
+      <h1><a href="./">HR 채용 레이더</a></h1>
+      <p class="checked" id="checked" role="status">공고를 불러오는 중입니다</p>
+      <div class="find" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>
+        <input id="q" type="search" autocomplete="off" enterkeyhint="search" aria-label="회사나 공고 제목 찾기" placeholder="회사나 공고 제목 찾기">
       </div>
-      <div class="sync-panel" aria-live="polite">
-        <span id="syncTime">데이터 로딩 중</span>
-        <strong id="newCount">신규 0</strong>
-      </div>
-    </header>
+      <button class="cond-open" id="condOpen" type="button" aria-haspopup="dialog">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
+        <span id="condCount">조건</span>
+      </button>
+    </div>
+  </header>
 
-    <main>
-      <section class="toolbar" aria-label="공고 탐색">
-        <nav class="tabs" aria-label="목록 탭">
-          <button class="tab is-active" type="button" data-tab="all">전체 <span id="tabAll">0</span></button>
-          <button class="tab" type="button" data-tab="new">신규 <span id="tabNew">0</span></button>
-          <button class="tab" type="button" data-tab="saved">북마크 <span id="tabSaved">0</span></button>
-          <button class="tab" type="button" data-tab="review">검토 필요 <span id="tabReview">0</span></button>
-          <button class="tab" type="button" data-tab="coverage">커버리지</button>
-        </nav>
+  <div class="page">
+    <aside class="index" aria-label="직무와 조건">
+      <h2 class="index-h" id="rolesH">직무</h2>
+      <ul class="roles" id="roles" aria-labelledby="rolesH"></ul>
+      <div id="condSide"></div>
+      <p class="keys">단축키<br><kbd>j</kbd> 다음 <kbd>k</kbd> 이전 <kbd>b</kbd> 저장 <kbd>Enter</kbd> 원문</p>
+    </aside>
 
-        <div class="filter-header">
-          <label class="search-field" for="searchInput">
-            <span>검색</span>
-            <input id="searchInput" type="search" autocomplete="off" placeholder="회사, 제목, 분류">
-          </label>
-          <button class="filter-toggle" id="openFilters" type="button">필터</button>
-        </div>
-
-        <div class="filters" id="filtersPanel">
-          <div class="filter-row" aria-label="직무 분류">
-            <button class="chip" type="button" data-role="TA">TA</button>
-            <button class="chip" type="button" data-role="HRM">HRM</button>
-            <button class="chip" type="button" data-role="HRD">HRD</button>
-            <button class="chip" type="button" data-role="CB">C&amp;B</button>
-            <button class="chip" type="button" data-role="ER">ER</button>
-            <button class="chip" type="button" data-role="OD">OD</button>
-            <button class="chip" type="button" data-role="BP">BP</button>
-            <button class="chip" type="button" data-role="PAY">PAY</button>
-            <button class="chip" type="button" data-role="HRC">HRC</button>
-          </div>
-
-          <div class="filter-row filter-row-secondary">
-            <div class="segment" aria-label="직급">
-              <button class="is-active" type="button" data-grade="all">전체</button>
-              <button type="button" data-grade="member">실무자</button>
-              <button type="button" data-grade="mid">준리더</button>
-              <button type="button" data-grade="lead">리더급</button>
-            </div>
-            <label class="select-field">
-              <span>그룹</span>
-              <select id="groupSelect">
-                <option value="all">전체</option>
-              </select>
-            </label>
-            <label class="select-field">
-              <span>기업구분</span>
-              <select id="typeSelect">
-                <option value="all">전체</option>
-                <option value="enterprise">대기업</option>
-                <option value="consulting">컨설팅·외국계</option>
-                <option value="smb">스타트업·중소</option>
-              </select>
-            </label>
-            <div class="exp-slider" aria-label="경력 연차 범위">
-              <span class="exp-slider-label">연차</span>
-              <div class="range-track">
-                <div class="range-fill" id="expFill"></div>
-                <input type="range" id="expMin" min="0" max="15" step="1" value="0" aria-label="최소 연차">
-                <input type="range" id="expMax" min="0" max="15" step="1" value="15" aria-label="최대 연차">
-              </div>
-              <span class="exp-slider-value" id="expValue">전체</span>
-            </div>
-            <label class="select-field">
-              <span>정렬</span>
-              <select id="sortSelect">
-                <option value="latest">최신순</option>
-                <option value="deadline">마감 임박순</option>
-                <option value="company">회사명순</option>
-              </select>
-            </label>
-          </div>
-
-          <div class="sheet-actions">
-            <button class="secondary-button" id="clearFilters" type="button">초기화</button>
-            <button class="primary-button" id="closeFilters" type="button">결과 보기</button>
-          </div>
-        </div>
-      </section>
-
-      <section class="status-line" aria-live="polite">
-        <span id="resultSummary">결과 0건</span>
-        <span id="coverageSummary">커버리지 대기</span>
-      </section>
-
-      <section class="list-surface" id="jobsView" aria-label="공고 목록">
-        <div class="loading-state" id="loadingState">
-          <span></span><span></span><span></span>
-        </div>
-        <div class="empty-state is-hidden" id="emptyState">
-          <h2>조건에 맞는 공고가 없습니다</h2>
-          <p>필터를 줄이거나 검토 필요 탭을 확인하세요.</p>
-        </div>
-        <div class="job-list" id="jobList" role="listbox" aria-label="HR 채용공고"></div>
-      </section>
-
-      <section class="coverage-surface is-hidden" id="coverageView" aria-label="커버리지 현황">
-        <div class="coverage-list" id="coverageList"></div>
-      </section>
+    <main id="main" tabindex="-1">
+      <section id="viewList" aria-label="공고 목록"></section>
+      <section id="viewPass" aria-label="훑어보기" hidden></section>
+      <section id="viewSaved" aria-label="저장한 공고" hidden></section>
+      <footer class="sources" id="sources"></footer>
     </main>
+
+    <aside class="kept" id="kept" aria-label="저장한 공고"></aside>
   </div>
 
-  <div class="sheet-backdrop" id="sheetBackdrop" hidden></div>
-  <script src="assets/app.js?v=2.3" defer></script>
+  <nav class="tabs" aria-label="화면">
+    <button type="button" data-view="list">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>공고</span>
+    </button>
+    <button type="button" data-view="pass">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="4" width="13" height="16" rx="2"/><path d="M4 7v10"/></svg><span id="tabPass">훑어보기</span>
+    </button>
+    <button type="button" data-view="saved">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 4h11v16.5L12 16.6l-5.5 3.9z"/></svg><span id="tabSaved">저장</span>
+    </button>
+  </nav>
+
+  <dialog class="sheet" id="condSheet" aria-labelledby="condTitle">
+    <div class="sheet-in">
+      <div class="sheet-top">
+        <h2 id="condTitle">조건</h2>
+        <button class="ico" id="condClose" type="button" aria-label="닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div id="condHome">
+        <div class="cond" id="cond">
+          <fieldset>
+            <legend>직급</legend>
+            <div class="seg">
+              <label><input type="radio" name="grade" value="all" checked><span>전체</span></label>
+              <label><input type="radio" name="grade" value="member"><span>실무자</span></label>
+              <label><input type="radio" name="grade" value="mid"><span>준리더</span></label>
+              <label><input type="radio" name="grade" value="lead"><span>리더</span></label>
+            </div>
+          </fieldset>
+          <label class="pick" id="expBox"><span>경력</span>
+            <select id="exp">
+              <option value="">전체</option>
+              <option value="0-2">2년 이하</option>
+              <option value="3-5">3년에서 5년</option>
+              <option value="6-9">6년에서 9년</option>
+              <option value="10-15">10년 이상</option>
+            </select>
+          </label>
+          <p class="hint" id="expHint" hidden>경력을 알 수 없는 공고도 함께 보입니다</p>
+          <label class="pick" id="groupBox"><span>그룹</span><select id="group"></select></label>
+          <label class="pick"><span>보는 순서</span>
+            <select id="sort">
+              <option value="latest">새로 찾은 순</option>
+              <option value="deadline">마감이 가까운 순</option>
+              <option value="company">회사 이름순</option>
+            </select>
+          </label>
+          <label class="tick"><input type="checkbox" id="review"><span id="reviewText">직무가 분명하지 않은 공고만</span></label>
+          <button class="btn plain" id="condClear" type="button" hidden>조건 모두 지우기</button>
+        </div>
+      </div>
+      <button class="btn solid" id="condDone" type="button">공고 보기</button>
+    </div>
+  </dialog>
+
+  <script src="assets/app.js?v=3.0" defer></script>
 </body>
 </html>
