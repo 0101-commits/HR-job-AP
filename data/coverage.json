@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:43:33+09:00",
+  "updated_at": "2026-12-28T19:34:45+09:00",
   "sources": [
     {
       "id": "jobflex",
@@ -147,9 +147,9 @@
     {
       "id": "kakao",
       "label": "Kakao Careers",
-      "status": "warn",
-      "last_ok": "2026-12-28T18:14:14+09:00",
-      "current_count": 3,
+      "status": "ok",
+      "last_ok": "2026-12-28T19:34:35+09:00",
+      "current_count": 0,
       "count_history": [
         3,
         3,
@@ -160,11 +160,11 @@
         3,
         3,
         3,
-        3
+        0
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
-      "note": "0건 감지로 직전값 유지"
+      "note": "갱신 성공"
     },
     {
       "id": "saramin",
@@ -180,11 +180,10 @@
     {
       "id": "wanted",
       "label": "원티드 안전망",
-      "status": "fail",
-      "last_ok": "2026-12-28T15:03:57+09:00",
-      "current_count": 220,
+      "status": "ok",
+      "last_ok": "2026-12-28T19:34:42+09:00",
+      "current_count": 228,
       "count_history": [
-        268,
         257,
         260,
         257,
@@ -193,25 +192,26 @@
         223,
         220,
         228,
-        224
+        224,
+        228
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
-      "note": "수집 실패 — 직전값 유지: HTTP Error 403: Forbidden"
+      "note": "갱신 성공"
     },
     {
       "id": "kofia",
       "label": "금융투자협회",
-      "status": "fail",
-      "last_ok": "2026-12-27T19:46:06+09:00",
-      "current_count": 0,
+      "status": "ok",
+      "last_ok": "2026-12-28T19:34:42+09:00",
+      "current_count": 10,
       "count_history": [
         10,
         10,
         10,
+        0,
+        0,
         10,
-        0,
-        0,
         10,
         10,
         10,
@@ -219,13 +219,13 @@
       ],
       "suspect_missing": 0,
       "parse_fail_rate": 0,
-      "note": "수집 실패 — 직전값 유지: <urlopen error timed out>"
+      "note": "갱신 성공"
     },
     {
       "id": "kvca",
       "label": "한국벤처캐피탈협회",
       "status": "ok",
-      "last_ok": "2026-12-28T18:43:28+09:00",
+      "last_ok": "2026-12-28T19:34:42+09:00",
       "current_count": 10,
       "count_history": [
         10,
@@ -247,7 +247,7 @@
       "id": "ksa",
       "label": "한국표준협회 채용정보",
       "status": "ok",
-      "last_ok": "2026-12-28T18:43:31+09:00",
+      "last_ok": "2026-12-28T19:34:44+09:00",
       "current_count": 9,
       "count_history": [
         10,
@@ -258,7 +258,7 @@
         10,
         10,
         10,
-        10,
+        9,
         9
       ],
       "suspect_missing": 0,
@@ -269,7 +269,7 @@
       "id": "khidi",
       "label": "한국보건산업진흥원 채용공고",
       "status": "ok",
-      "last_ok": "2026-12-28T18:43:33+09:00",
+      "last_ok": "2026-12-28T19:34:45+09:00",
       "current_count": 10,
       "count_history": [
         10,
