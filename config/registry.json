@@ -145,6 +145,7 @@
       "id": "wanted",
       "label": "원티드 안전망",
       "collector": "wanted_v4",
+      "stale_hours": 24,
       "layer": "L3",
       "enabled": true,
       "hr_scope": true
