@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import http.client
 import json
 import os
 import re
@@ -240,21 +241,38 @@ def refresh_metadata(jobs: list[dict[str, Any]], meta: dict[str, Any]) -> dict[s
 # 수집 레이어 — 실제 채용 사이트/API에서 공고 상세 딥링크를 가져온다
 # ---------------------------------------------------------------------------
 
-def http_get(url: str, defaults: dict[str, Any], accept: str = "application/json") -> bytes:
-    import http.client
+BROWSER_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+
+
+def http_get(
+    url: str,
+    defaults: dict[str, Any],
+    accept: str = "application/json",
+    user_agent: str | None = None,
+) -> bytes:
     request = urllib.request.Request(
         url,
         headers={
-            "User-Agent": defaults.get("user_agent", "HRJobRadar/2.1"),
+            "User-Agent": user_agent or defaults.get("user_agent", "HRJobRadar/2.1"),
             "Accept": accept,
             "Accept-Language": "ko, en;q=0.8",
         },
     )
-    try:
-        with urllib.request.urlopen(request, timeout=defaults.get("timeout_seconds", 20)) as response:
-            return response.read()
-    except http.client.IncompleteRead as e:
-        return e.partial
+    # 깃허브 서버에서 국내 사이트로 가는 길은 가끔 시간 초과가 난다. 답을 못 받은 경우만 한 번 더 묻는다
+    # (서버가 4xx, 5xx 로 답한 것은 다시 묻지 않는다).
+    for attempt in (1, 2):
+        try:
+            with urllib.request.urlopen(request, timeout=defaults.get("timeout_seconds", 20)) as response:
+                return response.read()
+        except http.client.IncompleteRead as error:
+            return error.partial
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if attempt == 2:
+                raise
+            time.sleep(defaults.get("retry_delay_seconds", 5))
+    raise AssertionError("unreachable")
 
 
 def http_get_json(url: str, defaults: dict[str, Any]) -> Any:
@@ -453,22 +471,7 @@ def collect_board_list(
 
     parse_row는 tr 태그 본문을 받아 {id, title, deadline} 를 돌려주는 파서.
     """
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-            "Accept": "text/html",
-            "Accept-Language": "ko, en;q=0.8",
-        },
-    )
-    html = b""
-    try:
-        with urllib.request.urlopen(req, timeout=defaults.get("timeout_seconds", 20)) as response:
-            html = response.read()
-    except http.client.IncompleteRead as e:
-        html = e.partial
-
-    text = html.decode("utf-8", errors="ignore")
+    text = http_get(url, defaults, accept="text/html", user_agent=BROWSER_UA).decode("utf-8", errors="ignore")
     jobs: list[dict[str, Any]] = []
     for row in re.findall(r"<tr[^>]*>(.*?)</tr>", text, re.DOTALL | re.IGNORECASE):
         parsed = parse_row(row)
@@ -583,27 +586,26 @@ def collect_khidi(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict
     )
 
 
+def deadline_from_title(title: str, posted: str | None) -> str | None:
+    """제목의 「(~1/12)」 꼴 마감일. 연도는 게시일 기준이고, 게시일보다 앞이면 이듬해로 본다."""
+    match = re.search(r"~\s*(\d{1,2})\s*[/.]\s*(\d{1,2})(?!\d)", title)
+    if not match or not posted:
+        return None
+    base = datetime.strptime(posted, "%Y-%m-%d")
+    for year in (base.year, base.year + 1):
+        try:
+            deadline = datetime(year, int(match.group(1)), int(match.group(2)))
+        except ValueError:
+            continue
+        if deadline >= base:
+            return deadline.strftime("%Y-%m-%d")
+    return None
+
+
 def collect_kofia(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict[str, Any]]:
     """금융투자협회(KOFIA) 채용게시판 수집기"""
     url = "https://www.kofia.or.kr/brd/m_96/list.do"
-    import urllib.request
-    import http.client
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
-            "Accept": "text/html",
-            "Accept-Language": "ko, en;q=0.8",
-        },
-    )
-    html = b""
-    try:
-        with urllib.request.urlopen(req, timeout=defaults.get("timeout_seconds", 20)) as response:
-            html = response.read()
-    except http.client.IncompleteRead as e:
-        html = e.partial
-
-    text = html.decode("utf-8", errors="ignore")
+    text = http_get(url, defaults, accept="text/html", user_agent=BROWSER_UA).decode("utf-8", errors="ignore")
 
     jobs: list[dict[str, Any]] = []
     for row in re.findall(r'<tr[^>]*>(.*?)</tr>', text, re.DOTALL | re.IGNORECASE):
@@ -623,8 +625,9 @@ def collect_kofia(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict
         if len(tds) >= 2:
             company = re.sub(r'<[^>]+>', '', tds[1]).strip()
 
-        date_match = re.search(r'<td class="num">(\d{4}-\d{2}-\d{2})</td>', row, re.IGNORECASE)
-        date = date_match.group(1) if date_match else None
+        # 목록의 날짜 칸은 게시일이다. 마감일로 쓰면 다음 날 전부 지난 공고로 빠진다.
+        posted_match = re.search(r'<td class="num">(\d{4}-\d{2}-\d{2})</td>', row, re.IGNORECASE)
+        posted = posted_match.group(1) if posted_match else None
 
         if title and seq:
             jobs.append({
@@ -634,7 +637,7 @@ def collect_kofia(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict
                 "url": f"https://www.kofia.or.kr/brd/m_96/view.do?seq={seq}",
                 "title": title,
                 "company": company,
-                "deadline": date,
+                "deadline": deadline_from_title(title, posted),
             })
     return jobs
 

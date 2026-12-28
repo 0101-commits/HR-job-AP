@@ -78,7 +78,8 @@
       "label": "Aon (Jibe JSON)",
       "collector": "jibe_json",
       "layer": "L1",
-      "enabled": true,
+      "enabled": false,
+      "note": "jobs.aon.com 이 JSON 대신 일반 화면을 돌려줌(2026-12 확인), 새 주소 재조사 필요",
       "targets": [
         "aon"
       ]
