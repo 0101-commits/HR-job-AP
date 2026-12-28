@@ -61,6 +61,8 @@ def keyword_match(text: str, keyword: str) -> bool:
     """짧은 영문 약어(hr, od, ta 등)가 다른 단어 안에서 오탐하지 않게 토큰 경계 매칭."""
     if re.fullmatch(r"[a-z0-9&./+\- ]+", keyword):
         return re.search(rf"(?<![a-z0-9]){re.escape(keyword)}(?![a-z0-9])", text) is not None
+    if keyword == "리더":  # 「솔리더스」 같은 회사 이름과 「리더십 교육」은 직급이 아니다
+        return re.search(r"리더(?!스|십|쉽)", text) is not None
     return keyword in text
 
 
@@ -315,6 +317,17 @@ def parse_date(value: Any) -> str | None:
     return None
 
 
+def wanted_years(row: dict[str, Any]) -> dict[str, int]:
+    """원티드 목록의 경력 범위. 100 은 「이상」(위쪽 끝 없음)을 뜻하는 값이라 비워 둔다."""
+    low, high = row.get("annual_from"), row.get("annual_to")
+    years: dict[str, int] = {}
+    if isinstance(low, int):
+        years["exp_min"] = low
+    if isinstance(high, int) and high < 100:
+        years["exp_max"] = high
+    return years
+
+
 def collect_wanted(source: dict[str, Any], defaults: dict[str, Any]) -> list[dict[str, Any]]:
     """원티드 v4 — HR 카테고리(tag 517) 전체. 상세 딥링크 = /wd/{id}."""
     jobs: list[dict[str, Any]] = []
@@ -343,6 +356,7 @@ def collect_wanted(source: dict[str, Any], defaults: dict[str, Any]) -> list[dic
                     "company": (row.get("company") or {}).get("name") or "",
                     "location": address.get("location"),
                     "deadline": parse_date(row.get("due_time")),
+                    **wanted_years(row),
                 }
             )
         offset += 100
@@ -671,18 +685,19 @@ COLLECTORS: dict[str, Callable[[dict[str, Any], dict[str, Any]], list[dict[str, 
 
 def apply_company_group(job: dict[str, Any], groups: dict[str, str]) -> dict[str, Any]:
     if not job.get("company_group"):
-        group = groups.get(job.get("company", ""))
+        name = (job.get("company") or "").strip()
+        group = groups.get(name) or groups.get(re.sub(r"\s*\([^)]*\)\s*$", "", name))
         if group:
             job["company_group"] = group
 
-    # 기업구분: 컨설팅·외국계 / 대기업(공정위 대기업집단 매핑) / 스타트업·중소
+    # 기업구분: 컨설팅·외국계 / 대기업(공정위 대기업집단 매핑) / 모름(None)
     group_lower = (job.get("company_group") or "").lower()
     if group_lower in CONSULTING_GROUPS:
         job["company_type"] = "consulting"
     elif job.get("company_group"):
         job["company_type"] = "enterprise"
     else:
-        job["company_type"] = "smb"
+        job["company_type"] = None  # 모르는 회사를 중소기업이라고 적지 않는다
     return job
 
 

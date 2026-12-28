@@ -209,5 +209,26 @@ class PageTests(unittest.TestCase):
         self.assertNotRegex(page, r"<script(?![^>]*\bsrc=)|\son[a-z]+=|https?://")
 
 
+class CompanyAndCareerTest(unittest.TestCase):
+    def test_leader_only_as_job_level(self):
+        self.assertEqual(collect.infer_grade("hr 리더 채용"), "lead")
+        self.assertEqual(collect.infer_grade("피플팀 리더"), "lead")
+        self.assertEqual(collect.infer_grade("솔리더스인베스트먼트 인사 담당"), "member")
+        self.assertEqual(collect.infer_grade("리더십 교육 담당자"), "member")
+
+    def test_company_type_known_or_empty(self):
+        groups = json.loads((ROOT / "config" / "registry.json").read_text(encoding="utf-8-sig"))["company_groups"]
+        kind = lambda name: collect.apply_company_group({"company": name}, groups)["company_type"]
+        for name in ("쿠팡", "에스케이그룹 (SK)", "하이브(HYBE)", "크래프톤(Krafton)"):
+            self.assertEqual(kind(name), "enterprise", name)
+        self.assertEqual(kind("맥킨지(McKinsey)"), "consulting")
+        self.assertIsNone(kind("처음 보는 회사"))
+
+    def test_wanted_years(self):
+        self.assertEqual(collect.wanted_years({"annual_from": 3, "annual_to": 7}), {"exp_min": 3, "exp_max": 7})
+        self.assertEqual(collect.wanted_years({"annual_from": 0, "annual_to": 100}), {"exp_min": 0})
+        self.assertEqual(collect.wanted_years({}), {})
+
+
 if __name__ == "__main__":
     unittest.main()
